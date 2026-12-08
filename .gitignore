@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js & build outputs
+.next/
+out/
+build/
+dist/
+
+# TypeScript & test artifacts
+*.tsbuildinfo
+next-env.d.ts
+coverage/
+
+# Environment & secret files
+.env
+.env.*
+*.env
+!.env.example
+
+# Agent, AI & editor metadata folders
+.gemini/
+.claude/
+.cursor/
+.agent/
+.agents/
+.antigravity/
+.windsurf/
+.cline/
+.roo/
+.aider*
+.vscode/
+.idea/
+CLAUDE.md
+AGENTS.md
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log

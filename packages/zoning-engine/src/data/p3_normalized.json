@@ -1,0 +1,2744 @@
+{
+  "schema_version": "2.0-strict-normalized",
+  "zone_code_th": "พ.๓",
+  "zone_code_ascii": "พ.3",
+  "colour": "RED",
+  "land_use_category": "COMMERCIAL",
+  "density_controls": {
+    "far_default": {
+      "value": 7.0,
+      "unit": "ratio"
+    },
+    "far_subzone_min": {
+      "value": 7,
+      "unit": "ratio"
+    },
+    "far_subzone_max": {
+      "value": 8,
+      "unit": "ratio"
+    },
+    "osr_default": {
+      "value": 4.5,
+      "unit": "percent"
+    },
+    "osr_subzone_min": {
+      "value": 4,
+      "unit": "percent"
+    },
+    "osr_subzone_max": {
+      "value": 4.5,
+      "unit": "percent"
+    },
+    "osr_basis": "TOTAL_GFA",
+    "permeable_open_space_min": {
+      "value": 50.0,
+      "unit": "percent_of_open_space"
+    },
+    "subdivision_cumulative_rule": true,
+    "exempt_building_types": [
+      "SINGLE_DETACHED_HOUSE",
+      "TWIN_HOUSE"
+    ],
+    "far_bonus": {
+      "applicable_to": [
+        "PUBLIC_BUILDING"
+      ],
+      "max_bonus": {
+        "value": 20.0,
+        "unit": "percent"
+      },
+      "public_open_space_multiplier": {
+        "value": 5.0,
+        "unit": "ratio"
+      },
+      "excludes_bca_open_space": true
+    }
+  },
+  "envelope_controls_in_bcp_pdf": {
+    "front_setback": null,
+    "side_setback": null,
+    "rear_setback": null,
+    "min_lot_size": null,
+    "max_height": null,
+    "amusement_park_tree_setback": {
+      "value": 12.0,
+      "unit": "m"
+    },
+    "worker_housing_max_distance_from_site": {
+      "value": 200.0,
+      "unit": "m"
+    },
+    "signage_restricted_buffer_road_ge_40m_or_heritage": {
+      "value": 50.0,
+      "unit": "m"
+    },
+    "signage_restricted_buffer_taksin_monument": {
+      "value": 200.0,
+      "unit": "m"
+    },
+    "signage_max_area_in_buffer": {
+      "value": 1.0,
+      "unit": "sqm"
+    },
+    "signage_max_weight_in_buffer": {
+      "value": 10.0,
+      "unit": "kg"
+    },
+    "eia_trigger_units": null,
+    "eia_trigger_area": null,
+    "eia_trigger_height": null,
+    "airport_height_limit": null,
+    "heritage_overlay": null
+  },
+  "building_use_rules": [
+    {
+      "use_id": "01_SINGLE_DETACHED_HOUSE",
+      "category": "RESIDENTIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ที่อยู่อาศัยประเภทบ้านเดี่ยว",
+        "use_en": "Single detached house",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "02_SEMI_DETACHED_TWIN_HOUSE",
+      "category": "RESIDENTIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ที่อยู่อาศัยประเภทบ้านแฝด",
+        "use_en": "Semi-detached / twin house",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "03_TOWNHOUSE_ROW_HOUSE",
+      "category": "RESIDENTIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ที่อยู่อาศัยประเภทบ้านแถว",
+        "use_en": "Townhouse / row house",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "04_SHOPHOUSE_ROW_BUILDING_RESIDENTIAL",
+      "category": "RESIDENTIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ที่อยู่อาศัยประเภทห้องแถว ตึกแถว",
+        "use_en": "Shophouse / row building (residential)",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "05_MULTI_FAMILY_RESIDENTIAL_CONDO_1_000_SQ_M",
+      "category": "RESIDENTIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 1000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 1000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ที่อยู่อาศัยประเภทอาคารอยู่อาศัยรวม พื้นที่ไม่เกิน 1,000 ตารางเมตร",
+        "use_en": "Multi-family residential / Condo <= 1,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "06_MULTI_FAMILY_RESIDENTIAL_CONDO_2_000_SQ_M",
+      "category": "RESIDENTIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 2000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 2000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ที่อยู่อาศัยประเภทอาคารอยู่อาศัยรวม พื้นที่ไม่เกิน 2,000 ตารางเมตร",
+        "use_en": "Multi-family residential / Condo <= 2,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "07_MULTI_FAMILY_RESIDENTIAL_CONDO_5_000_SQ_M",
+      "category": "RESIDENTIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 5000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 5000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ที่อยู่อาศัยประเภทอาคารอยู่อาศัยรวม พื้นที่ไม่เกิน 5,000 ตารางเมตร",
+        "use_en": "Multi-family residential / Condo <= 5,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "08_MULTI_FAMILY_RESIDENTIAL_CONDO_10_000_SQ_M",
+      "category": "RESIDENTIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "2",
+      "thresholds": {
+        "area_min": {
+          "value": 10000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 10000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 16,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "ที่อยู่อาศัยประเภทอาคารอยู่อาศัยรวม พื้นที่ไม่เกิน 10,000 ตารางเมตร",
+        "use_en": "Multi-family residential / Condo <= 10,000 sq.m.",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 16 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 16 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "09_MULTI_FAMILY_RESIDENTIAL_CONDO_10_000_SQ_M",
+      "category": "RESIDENTIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "3",
+      "thresholds": {
+        "area_min": {
+          "value": 10000,
+          "unit": "sqm"
+        },
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 30,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "ที่อยู่อาศัยประเภทอาคารอยู่อาศัยรวม พื้นที่เกิน 10,000 ตารางเมตร",
+        "use_en": "Multi-family residential / Condo > 10,000 sq.m.",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 30 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 30 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "10_COMMERCIAL_SHOPHOUSE_ROW_BUILDING",
+      "category": "COMMERCIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "พาณิชยกรรมประเภทห้องแถว ตึกแถว",
+        "use_en": "Commercial shophouse / row building",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "11_COMMERCIAL_100_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 100,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 100,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "พาณิชยกรรมพื้นที่ไม่เกิน 100 ตารางเมตร",
+        "use_en": "Commercial <= 100 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "12_COMMERCIAL_300_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 300,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 300,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "พาณิชยกรรมพื้นที่ไม่เกิน 300 ตารางเมตร",
+        "use_en": "Commercial <= 300 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "13_COMMERCIAL_500_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 500,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 500,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "พาณิชยกรรมพื้นที่ไม่เกิน 500 ตารางเมตร",
+        "use_en": "Commercial <= 500 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "14_COMMERCIAL_1_000_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 1000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 1000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "พาณิชยกรรมพื้นที่ไม่เกิน 1,000 ตารางเมตร",
+        "use_en": "Commercial <= 1,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "15_COMMERCIAL_2_000_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 2000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 2000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "พาณิชยกรรมพื้นที่ไม่เกิน 2,000 ตารางเมตร",
+        "use_en": "Commercial <= 2,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "16_COMMERCIAL_5_000_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 5000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 5000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "พาณิชยกรรมพื้นที่ไม่เกิน 5,000 ตารางเมตร",
+        "use_en": "Commercial <= 5,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "17_COMMERCIAL_10_000_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "1",
+      "thresholds": {
+        "area_min": {
+          "value": 10000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 10000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 12,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "พาณิชยกรรมพื้นที่ไม่เกิน 10,000 ตารางเมตร",
+        "use_en": "Commercial <= 10,000 sq.m.",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 12 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 12 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "18_COMMERCIAL_10_000_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "3",
+      "thresholds": {
+        "area_min": {
+          "value": 10000,
+          "unit": "sqm"
+        },
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 30,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "พาณิชยกรรมพื้นที่เกิน 10,000 ตารางเมตร",
+        "use_en": "Commercial > 10,000 sq.m.",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 30 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 30 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "19_OFFICE_SHOPHOUSE_ROW_BUILDING",
+      "category": "OFFICE",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สำนักงานประเภทห้องแถว ตึกแถว",
+        "use_en": "Office shophouse / row building",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "20_OFFICE_100_SQ_M",
+      "category": "OFFICE",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 100,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 100,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สำนักงานพื้นที่ไม่เกิน 100 ตารางเมตร",
+        "use_en": "Office <= 100 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "21_OFFICE_300_SQ_M",
+      "category": "OFFICE",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 300,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 300,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สำนักงานพื้นที่ไม่เกิน 300 ตารางเมตร",
+        "use_en": "Office <= 300 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "22_OFFICE_500_SQ_M",
+      "category": "OFFICE",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 500,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 500,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สำนักงานพื้นที่ไม่เกิน 500 ตารางเมตร",
+        "use_en": "Office <= 500 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "23_OFFICE_1_000_SQ_M",
+      "category": "OFFICE",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 1000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 1000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สำนักงานพื้นที่ไม่เกิน 1,000 ตารางเมตร",
+        "use_en": "Office <= 1,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "24_OFFICE_2_000_SQ_M",
+      "category": "OFFICE",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 2000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 2000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สำนักงานพื้นที่ไม่เกิน 2,000 ตารางเมตร",
+        "use_en": "Office <= 2,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "25_OFFICE_5_000_SQ_M",
+      "category": "OFFICE",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 5000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 5000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สำนักงานพื้นที่ไม่เกิน 5,000 ตารางเมตร",
+        "use_en": "Office <= 5,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "26_OFFICE_10_000_SQ_M",
+      "category": "OFFICE",
+      "status": "CONDITIONAL",
+      "condition_code": "2",
+      "thresholds": {
+        "area_min": {
+          "value": 10000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 10000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 16,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "สำนักงานพื้นที่ไม่เกิน 10,000 ตารางเมตร",
+        "use_en": "Office <= 10,000 sq.m.",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 16 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 16 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "27_OFFICE_10_000_SQ_M",
+      "category": "OFFICE",
+      "status": "CONDITIONAL",
+      "condition_code": "3",
+      "thresholds": {
+        "area_min": {
+          "value": 10000,
+          "unit": "sqm"
+        },
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 30,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "สำนักงานพื้นที่เกิน 10,000 ตารางเมตร",
+        "use_en": "Office > 10,000 sq.m.",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 30 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 30 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "28_HOTEL_80_ROOMS",
+      "category": "HOSPITALITY",
+      "status": "CONDITIONAL",
+      "condition_code": "2",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": {
+          "value": 80,
+          "unit": "rooms"
+        }
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 16,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "โรงแรมเกิน 80 ห้อง",
+        "use_en": "Hotel > 80 rooms",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 16 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 16 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "29_MARKET_1_000_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": {
+          "value": 1000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 1000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ตลาดพื้นที่ไม่เกิน 1,000 ตารางเมตร",
+        "use_en": "Market <= 1,000 sq.m.",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "30_MARKET_2_500_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "1",
+      "thresholds": {
+        "area_min": {
+          "value": 2500,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 2500,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 12,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "ตลาดพื้นที่ไม่เกิน 2,500 ตารางเมตร",
+        "use_en": "Market <= 2,500 sq.m.",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 12 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 12 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "31_MARKET_5_000_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "3",
+      "thresholds": {
+        "area_min": {
+          "value": 5000,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 5000,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 30,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "ตลาดพื้นที่ไม่เกิน 5,000 ตารางเมตร",
+        "use_en": "Market <= 5,000 sq.m.",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 30 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 30 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "32_MARKET_5_000_SQ_M",
+      "category": "COMMERCIAL",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": {
+          "value": 5000,
+          "unit": "sqm"
+        },
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ตลาดพื้นที่เกิน 5,000 ตารางเมตร",
+        "use_en": "Market > 5,000 sq.m.",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "33_FUEL_DEPOT_FUEL_STORAGE_FOR_SALE",
+      "category": "INDUSTRIAL_UTILITY",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "คลังน้ำมันเชื้อเพลิง/สถานที่เก็บรักษาน้ำมันเชื้อเพลิงเพื่อจำหน่าย",
+        "use_en": "Fuel depot / fuel storage for sale",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "34_GAS_PETROL_SERVICE_STATION",
+      "category": "UTILITY",
+      "status": "CONDITIONAL",
+      "condition_code": "1",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 12,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "สถานีบริการน้ำมันเชื้อเพลิง",
+        "use_en": "Gas / petrol service station",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 12 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 12 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "35_GAS_FILLING_STORAGE_FACILITY",
+      "category": "UTILITY",
+      "status": "CONDITIONAL",
+      "condition_code": "11",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานที่บรรจุก๊าซ/สถานที่เก็บก๊าซ/ห้องบรรจุก๊าซ",
+        "use_en": "Gas filling / storage facility",
+        "condition_th": "กิจการบางประเภทที่ระบุไว้ในกฎกระทรวงฯ",
+        "condition_en": "Specific categories specified in the Ministerial Regulation"
+      }
+    },
+    {
+      "use_id": "36_LPG_SERVICE_STATION",
+      "category": "UTILITY",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานีบริการก๊าซปิโตรเลียมเหลว",
+        "use_en": "LPG service station",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "37_NGV_NATURAL_GAS_SERVICE_STATION",
+      "category": "UTILITY",
+      "status": "CONDITIONAL",
+      "condition_code": "1",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 12,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "สถานีบริการก๊าซธรรมชาติ",
+        "use_en": "NGV / natural gas service station",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 12 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 12 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "38_CONVENTION_CENTER_EXHIBITION_HALL",
+      "category": "PUBLIC_COMMERCIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "3",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 30,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "ศูนย์ประชุม/อาคารแสดงสินค้า/นิทรรศการ",
+        "use_en": "Convention center / exhibition hall",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 30 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 30 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "39_ENTERTAINMENT_SERVICE_VENUE_ACT",
+      "category": "ENTERTAINMENT",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานบริการ",
+        "use_en": "Entertainment / service venue (Act)",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "40_THEATER_CINEMA",
+      "category": "ENTERTAINMENT",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "โรงมหรสพ",
+        "use_en": "Theater / cinema",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "41_AMUSEMENT_PARK",
+      "category": "ENTERTAINMENT",
+      "status": "CONDITIONAL",
+      "condition_code": "3",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 30,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "สวนสนุก",
+        "use_en": "Amusement park",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 30 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 30 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "42_RACE_TRACK",
+      "category": "ENTERTAINMENT",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สนามแข่งรถ",
+        "use_en": "Race track",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "43_HORSE_RACING_TRACK",
+      "category": "ENTERTAINMENT",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สนามแข่งม้า",
+        "use_en": "Horse racing track",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "44_SHOOTING_RANGE",
+      "category": "ENTERTAINMENT",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สนามยิงปืน",
+        "use_en": "Shooting range",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "45_ZOO",
+      "category": "ENTERTAINMENT",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สวนสัตว์",
+        "use_en": "Zoo",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "46_ANIMAL_SHELTER_PET_BOARDING",
+      "category": "AGRICULTURE_OTHER",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานสงเคราะห์หรือรับเลี้ยงสัตว์",
+        "use_en": "Animal shelter / pet boarding",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "47_FACTORY_IN_SHOPHOUSE_ROW_BUILDING",
+      "category": "INDUSTRIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "9",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "โรงงานประเภทห้องแถว ตึกแถว",
+        "use_en": "Factory in shophouse / row building",
+        "condition_th": "เงื่อนไขตามบัญชีท้ายกฎกระทรวงฯ",
+        "condition_en": "Subject to Ministerial Regulation Appendix"
+      }
+    },
+    {
+      "use_id": "48_FACTORY_100_SQ_M",
+      "category": "INDUSTRIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "9",
+      "thresholds": {
+        "area_min": {
+          "value": 100,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 100,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "โรงงานพื้นที่ไม่เกิน 100 ตารางเมตร",
+        "use_en": "Factory <= 100 sq.m.",
+        "condition_th": "เงื่อนไขตามบัญชีท้ายกฎกระทรวงฯ",
+        "condition_en": "Subject to Ministerial Regulation Appendix"
+      }
+    },
+    {
+      "use_id": "49_FACTORY_300_SQ_M",
+      "category": "INDUSTRIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "9",
+      "thresholds": {
+        "area_min": {
+          "value": 300,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 300,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "โรงงานพื้นที่ไม่เกิน 300 ตารางเมตร",
+        "use_en": "Factory <= 300 sq.m.",
+        "condition_th": "เงื่อนไขตามบัญชีท้ายกฎกระทรวงฯ",
+        "condition_en": "Subject to Ministerial Regulation Appendix"
+      }
+    },
+    {
+      "use_id": "50_FACTORY_500_SQ_M",
+      "category": "INDUSTRIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "9",
+      "thresholds": {
+        "area_min": {
+          "value": 500,
+          "unit": "sqm"
+        },
+        "area_max": {
+          "value": 500,
+          "unit": "sqm"
+        },
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "โรงงานพื้นที่ไม่เกิน 500 ตารางเมตร",
+        "use_en": "Factory <= 500 sq.m.",
+        "condition_th": "เงื่อนไขตามบัญชีท้ายกฎกระทรวงฯ",
+        "condition_en": "Subject to Ministerial Regulation Appendix"
+      }
+    },
+    {
+      "use_id": "51_FACTORY_500_SQ_M",
+      "category": "INDUSTRIAL",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": {
+          "value": 500,
+          "unit": "sqm"
+        },
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "โรงงานพื้นที่เกิน 500 ตารางเมตร",
+        "use_en": "Factory > 500 sq.m.",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "52_READY_MIX_CONCRETE_PLANT_TEMPORARY",
+      "category": "INDUSTRIAL",
+      "status": "CONDITIONAL",
+      "condition_code": "10",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "หน่วยงานคอนกรีตผสมเสร็จ (ชั่วคราว)",
+        "use_en": "Ready-mix concrete plant (temporary)",
+        "condition_th": "เงื่อนไขตั้งชั่วคราวในหน่วยสถานที่ก่อสร้างหรือบริเวณใกล้เคียง",
+        "condition_en": "Temporary at construction site or nearby"
+      }
+    },
+    {
+      "use_id": "53_SLAUGHTERHOUSE_LIVESTOCK_HOLDING",
+      "category": "AGRICULTURE_OTHER",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "โรงฆ่าสัตว์/โรงพักสัตว์",
+        "use_en": "Slaughterhouse / livestock holding",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "54_AGRICULTURAL_PRODUCE_SILO",
+      "category": "AGRICULTURE_OTHER",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ไซโลเก็บผลิตผลทางการเกษตร",
+        "use_en": "Agricultural produce silo",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "55_COMMERCIAL_LIVESTOCK_FARMING",
+      "category": "AGRICULTURE_OTHER",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "การเลี้ยงสัตว์เพื่อการค้า",
+        "use_en": "Commercial livestock farming",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "56_SALTWATER_BRACKISH_AQUACULTURE",
+      "category": "AGRICULTURE_OTHER",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "การเพาะเลี้ยงสัตว์น้ำเค็ม/น้ำกร่อย",
+        "use_en": "Saltwater / brackish aquaculture",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "57_PASSENGER_TRANSPORT_TERMINAL",
+      "category": "TRANSPORT_LOGISTICS",
+      "status": "CONDITIONAL",
+      "condition_code": "2",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 16,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "สถานีขนส่งผู้โดยสาร",
+        "use_en": "Passenger transport terminal",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 16 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 16 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "58_GOODS_STORAGE_FREIGHT_TERMINAL_LOGISTICS",
+      "category": "TRANSPORT_LOGISTICS",
+      "status": "CONDITIONAL",
+      "condition_code": "3",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 30,
+          "unit": "m"
+        },
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานที่เก็บ/สถานีรับส่ง/กิจการรับส่งสินค้า",
+        "use_en": "Goods storage / freight terminal / logistics",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 30 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 30 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "59_USED_MACHINERY_PARTS_TRADE_STORAGE",
+      "category": "INDUSTRIAL",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "การซื้อขาย/เก็บชิ้นส่วนเครื่องจักรกลเก่า",
+        "use_en": "Used machinery parts trade / storage",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "60_SCRAP_MATERIAL_TRADE_STORAGE_100_SQ_M_ENCLOSED",
+      "category": "INDUSTRIAL",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": {
+          "value": 100,
+          "unit": "sqm"
+        },
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "การซื้อขาย/เก็บเศษวัสดุพื้นที่เกิน 100 ตารางเมตร (เป็นอาคารปิด)",
+        "use_en": "Scrap material trade/storage > 100 sq.m. (enclosed)",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "61_SEWAGE_AND_SOLID_WASTE_DISPOSAL",
+      "category": "UTILITY",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "การกำจัดสิ่งปฏิกูลและมูลฝอย",
+        "use_en": "Sewage and solid waste disposal",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "62_HAZARDOUS_WASTE_DISPOSAL",
+      "category": "UTILITY",
+      "status": "PROHIBITED",
+      "condition_code": "x",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "การกำจัดวัตถุอันตราย",
+        "use_en": "Hazardous waste disposal",
+        "condition_th": "ไม่อนุญาต",
+        "condition_en": "Prohibited"
+      }
+    },
+    {
+      "use_id": "63_CEMETERY_CREMATORIUM",
+      "category": "INSTITUTIONAL",
+      "status": "CONDITIONAL",
+      "condition_code": "7",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สุสาน/ฌาปนสถาน",
+        "use_en": "Cemetery / crematorium",
+        "condition_th": "เงื่อนไขทดแทนของเดิม",
+        "condition_en": "Replacement of existing facility only"
+      }
+    },
+    {
+      "use_id": "64_SCHOOL_BELOW_HIGHER_VOCATIONAL_EDUCATION",
+      "category": "INSTITUTIONAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานศึกษาระดับต่ำกว่าอุดม/อาชีวศึกษา",
+        "use_en": "School below higher/vocational education",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "65_HIGHER_VOCATIONAL_EDUCATION_INSTITUTION",
+      "category": "INSTITUTIONAL",
+      "status": "CONDITIONAL",
+      "condition_code": "2",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": {
+          "value": 16,
+          "unit": "m"
+        },
+        "transit_station_radius": {
+          "value": 500,
+          "unit": "m"
+        },
+        "or_transit_station_exception": true
+      },
+      "metadata": {
+        "use_th": "สถานศึกษาระดับอุดม/อาชีวศึกษา",
+        "use_en": "Higher / vocational education institution",
+        "condition_th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 16 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "condition_en": "Fronting a road with right-of-way >= 16 m, or within 500 m of a mass transit station"
+      }
+    },
+    {
+      "use_id": "66_HOSPITAL_MEDICAL_FACILITY",
+      "category": "INSTITUTIONAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานพยาบาล",
+        "use_en": "Hospital / medical facility",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "67_ORPHANAGE_CHILD_CARE_SHELTER",
+      "category": "INSTITUTIONAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานสงเคราะห์หรือรับเลี้ยงเด็ก",
+        "use_en": "Orphanage / child care shelter",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "68_ELDERLY_CARE_HOME",
+      "category": "INSTITUTIONAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานสงเคราะห์หรือรับเลี้ยงคนชรา",
+        "use_en": "Elderly care home",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "69_DISABILITY_CARE_FACILITY",
+      "category": "INSTITUTIONAL",
+      "status": "PERMITTED",
+      "condition_code": null,
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "สถานสงเคราะห์หรือรับเลี้ยงคนพิการ",
+        "use_en": "Disability care facility",
+        "condition_th": "อนุญาต",
+        "condition_en": "Permitted (subject to general building law)"
+      }
+    },
+    {
+      "use_id": "70_ADVERTISING_BILLBOARD",
+      "category": "OTHER",
+      "status": "CONDITIONAL",
+      "condition_code": "4",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ป้ายโฆษณา",
+        "use_en": "Advertising billboard",
+        "condition_th": "เงื่อนไขเรื่องที่ตั้ง",
+        "condition_en": "Location condition"
+      }
+    },
+    {
+      "use_id": "71_TEMPORARY_WORKERS_HOUSING",
+      "category": "OTHER",
+      "status": "CONDITIONAL",
+      "condition_code": "10",
+      "thresholds": {
+        "area_min": null,
+        "area_max": null,
+        "rooms_min": null
+      },
+      "access_requirements": {
+        "min_road_width": null,
+        "transit_station_radius": null,
+        "or_transit_station_exception": false
+      },
+      "metadata": {
+        "use_th": "ที่พักอาศัยชั่วคราวสำหรับคนงาน",
+        "use_en": "Temporary workers housing",
+        "condition_th": "เงื่อนไขตั้งชั่วคราวในหน่วยสถานที่ก่อสร้างหรือบริเวณใกล้เคียง",
+        "condition_en": "Temporary at construction site or nearby"
+      }
+    }
+  ],
+  "subzones": [
+    {
+      "subzone_code": "พ.๓-๔๓",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๔๑",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๔๐",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๙",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๔๒",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๘",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๘",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๙",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๗",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๐",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๒",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๓",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๔",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๗",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๖",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๓",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๕",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๒",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๗",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๖",
+      "far": {
+        "value": 8,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๐",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๔",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๔",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๙",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๘",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒๑",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๕",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๙",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๑",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๐",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๒",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๖",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๕",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๘",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๔",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๕",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๒",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑๓",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๗",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๑",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๑",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    },
+    {
+      "subzone_code": "พ.๓-๓๖",
+      "far": {
+        "value": 7,
+        "unit": "ratio"
+      },
+      "osr": {
+        "value": 4.5,
+        "unit": "percent"
+      },
+      "front_setback": null,
+      "side_setback": null,
+      "rear_setback": null,
+      "min_lot_size": null,
+      "max_height": null
+    }
+  ],
+  "metadata": {
+    "colour_th": "เขตสีแดง",
+    "description_th": "ที่ดินประเภทพาณิชยกรรม",
+    "description_en": "Commercial land use zone intended as an urban commercial center supporting business, trade, services, and recreation for the general public (subzones พ.3-1 to พ.3-43).",
+    "law_clauses_th": [
+      {
+        "page": 1,
+        "text_th": "หน้า ๑ \nส่วนที่ ๑ \nแผนผังก ำหนดกำรใช้ประโยชน์ที่ดินตำมที่ได้จ ำแนกประเภท \n----------------------- \nข้อ ๗ แผนผังก าหนดการใช้ประโยชน์ที่ดินตามที่ได้จ าแนกประเภทพร้อมด้วยข้อก าหนด ได้จัดท าขึ้น\nเพื่อส่งเสริมสุขลักษณะ ความปลอดภัยของประชาชน และสวัสดิภาพของสังคม ให้สอดคล้องเหมาะสมกับ\nศักยภาพของการให้บริการของระบบคมนาคมและขนส่ง การสาธารณูปโภค และการสาธารณูปการในแต่ละ\nบริเวณ ตลอดจนเพื่อรองรับการพัฒนาของเมืองในอนาคตตามวัตถุประสงค์ของผังเมืองรวม \nการใช้ประโยชน์ที่ดินตามแผนผังก าหนดการใช้ประโยชน์ที่ดินตามที่ได้จ าแนกประเภทท้ายกฎกระทรวง\nนี้ ให้เป็นไปดังต่อไปนี้ \n(๔) ที่ดินประเภท พ. ๑ ถึง พ. ๕ ที่ก าหนดไว้เป็นสีแดง ให้เป็นที่ดินประเภทพาณิชยกรรม โดยมี\nวัตถุประสงค์และจ าแนกเป็นบริเวณ ดังต่อไปนี้ \n(ค) ที่ดินประเภท พ. ๓ มีวัตถุประสงค์เพื่อให้ใช้ประโยชน์เป็นศูนย์พาณิชยกรรมของเมือง เพื่อ\nรองรับการประกอบกิจกรรมทางธุรกิจ การค้า การบริการ และนันทนาการที่ให้บริการแก่ประชาชนโดยทั่วไป \nจ าแนกเป็นบริเวณ พ. ๓ - ๑ ถึง พ. ๓ - ๔๓ \n \nข้อ ๒๐ ที่ดินประเภท พ. ๓ เป็นที่ดินประเภทพาณิชยกรรมที่มีวัตถุประสงค์เพื่อให้ใช้ประโยชน์เป็นศูนย์\nพาณิชยกรรมของเมือง เพื่อรองรับการประกอบกิจกรรมทางธุรกิจ การค้า การบริการ และนันทนาการที่\nให้บริการแก่ประชาชนโดยทั่วไป \nที่ดินประเภทนี้ ห้ามใช้ประโยชน์ที่ดินเพื่อกิจการตามที่ก าหนด ดังต่อไปนี้ \n(๑) โรงงานทุกจ าพวกตามกฎหมายว่าด้วยโรงงาน เว้นแต่โรงงานตามประเภท ชนิด และจ าพวกที่\nก าหนดให้ด าเนินการได้ตามบัญชีท้ายกฎกระทรวงนี้ ที่ไม่ก่อเหตุร าคาญตามกฎหมายว่าด้วยการสาธารณสุข\nหรือไม่เป็นมลพิษต่อชุมชนหรือสิ่งแวดล้อมตามกฎหมายว่าด้วยการส่งเสริมและรักษาคุณภาพสิ่งแวดล้อม\nแห่งชาติ และมีพื้นที่ประกอบการไม่เกิน ๕๐๐ ตารางเมตร \n(๒) การท าผลิตภัณฑ์คอนกรีตผสมที่ไม่เข้าข่ายโรงงาน เว้นแต่กรณีที่เป็นหน่วยงานคอนกรีตผสมเสร็จใน\nลักษณะชั่วคราวที่ตั้งอยู่ในหน่วยงานก่อสร้างหรือบริเวณใกล้เคียงเพื่อประโยชน์แก่โครงการก่อสร้างนั้น \n(๓) คลังน้ ามันเชื้อเพลิงและสถานที่ที่ใช้ในการเก็บรักษาน้ ามันเชื้อเพลิง ที่ไม่ใช่ก๊าซปิโตรเลียมเหลวและ\nก๊าซธรรมชาติ เพื่อจ าหน่ายที่ต้องขออนุญาตตามกฎหมายว่าด้วยการควบคุมน้ ามันเชื้อเพลิง เว้นแต่ สถานี\nบริการน้ ามันเชื้อเพลิงที่ตั้งอยู่ริมถนนสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๑๒ เมตร"
+      },
+      {
+        "page": 2,
+        "text_th": "หน้า ๒ \n(๔) สถานที่บรรจุก๊าซ สถานที่เก็บก๊าซ และห้องบรรจุก๊าซ ส าหรับก๊าซปิโตรเลียมเหลวและก๊าซ\nธรรมชาติตามกฎหมายว่าด้วยการควบคุมน้ ามันเชื้อเพลิง เว้นแต่สถานีบริการก๊าซธรรมชาติที่ตั้งอยู่ริมถนน\nสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๑๒ เมตร ร้านจ าหน่ายก๊าซ สถานที่ใช้ก๊าซและสถานที่จ าหน่ายอาหารที่\nใช้ก๊าซ \n(๕) การเลี้ยงสัตว์ทุกชนิดเพื่อการค้าที่อาจก่อเหตุร าคาญตามกฎหมายว่าด้วยการสาธารณสุข \n(๖) การเพาะเลี้ยงสัตว์น้ าเค็มหรือน้ ากร่อย \n(๗) สุสานและฌาปนสถานตามกฎหมายว่าด้วยสุสานและฌาปนสถาน เว้นแต่เป็นการก่อสร้างแทนฌา\nปนสถานที่มีอยู่เดิม \n(๘) โรงแรมตามกฎหมายว่าด้วยโรงแรมที่มีจ านวนห้องพักเกิน ๘๐ ห้อง เว้นแต่ที่ตั้งอยู่ริมถนนสาธารณะ\nที่มีขนาดเขตทางไม่น้อยกว่า ๑๖ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบสถานีรถไฟฟ้า\nขนส่งมวลชน \n(๙) การอยู่อาศัยประเภทอาคารอยู่อาศัยรวมที่มีพื้นที่อาคารรวมเกิน ๕,๐๐๐ ตารางเมตร เว้นแต่ \n(ก) การอยู่อาศัยที่มีพื้นที่อาคารรวมเกิน ๕,๐๐๐ ตารางเมตร แต่ไม่เกิน ๑๐,๐๐๐ ตารางเมตร ที่ตั้ง\nอยู่ริมถนนสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๑๖ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณ\nโดยรอบสถานีรถไฟฟ้าขนส่งมวลชน \n(ข) การอยู่อาศัยที่มีพื้นที่อาคารรวมเกิน ๑๐,๐๐๐ ตารางเมตร ที่ตั้งอยู่ริมถนนสาธารณะที่มีขนาด\nเขตทางไม่น้อยกว่า ๓๐ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบสถานีรถไฟฟ้าขนส่ง\nมวลชน \n(๑๐) การประกอบพาณิชยกรรมที่มีพื้นที่ประกอบการเกิน ๕,๐๐๐ ตารางเมตร เว้นแต่ \n(ก) การประกอบพาณิชยกรรมที่มีพื้นที่ประกอบการเกิน ๕,๐๐๐ ตารางเมตร แต่ไม่เกิน ๑๐,๐๐๐ \nตารางเมตร ที่ตั้งอยู่ริมถนนสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๑๒ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร \nจากบริเวณโดยรอบสถานีรถไฟฟ้าขนส่งมวลชน \n(ข) การประกอบพาณิชยกรรมที่มีพื้นที่ประกอบการเกิน ๑๐,๐๐๐ ตารางเมตร ที่ตั้งอยู่ริมถนน\nสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๓๐ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบสถานี\nรถไฟฟ้าขนส่งมวลชน \n(๑๑) ส านักงานที่มีพื้นที่ประกอบการเกิน ๕,๐๐๐ ตารางเมตร เว้นแต่"
+      },
+      {
+        "page": 3,
+        "text_th": "หน้า ๓ \n(ก) ส านักงานที่มีพื้นที่ประกอบการเกิน ๕,๐๐๐ ตารางเมตร แต่ไม่เกิน ๑๐,๐๐๐ ตารางเมตร ที่ตั้ง\nอยู่ริมถนนสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๑๖ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณ\nโดยรอบสถานีรถไฟฟ้าขนส่งมวลชน \n(ข) ส านักงานที่มีพื้นที่ประกอบการเกิน ๑๐,๐๐๐ ตารางเมตร ที่ตั้งอยู่ริมถนนสาธารณะที่มีขนาด\nเขตทางไม่น้อยกว่า ๓๐ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบสถานีรถไฟฟ้าขนส่ง\nมวลชน \n(๑๒) การติด ตั้ง หรือก่อสร้างป้ายที่มีขนาดเกิน ๑ ตารางเมตร หรือมีน้ าหนักรวมทั้งโครงสร้างเกิน ๑๐ \nกิโลกรัม ในบริเวณที่มีระยะห่างจากวัด โบราณสถาน ทางพิเศษ หรือถนนสาธารณะที่มีขนาดเขตทางตั้งแต่ ๔๐ \nเมตร ถึงจุดติด ตั้ง หรือก่อสร้างป้ายน้อยกว่า ๕๐ เมตร และในบริเวณที่มีระยะห่างจากจุดศูนย์กลางของ\nอนุสาวรีย์สมเด็จพระเจ้าตากสินมหาราชน้อยกว่า ๒๐๐ เมตร เว้นแต่ป้ายชื่ออาคารหรือสถานประกอบการ และ\nป้ายสถานีบริการน้ ามันเชื้อเพลิงหรือสถานีบริการก๊าซ \n(๑๓) สถานที่เก็บสินค้า สถานีรับส่งสินค้าหรือการประกอบกิจการรับส่งสินค้า เว้นแต่ที่ตั้งอยู่ริมถนน\nสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๓๐ เมตร \n(๑๔) ศูนย์ประชุม อาคารแสดงสินค้าหรือนิทรรศการ เว้นแต่ที่ตั้งอยู่ริมถนนสาธารณะที่มีขนาดเขตทาง\nไม่น้อยกว่า ๓๐ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบสถานีรถไฟฟ้าขนส่งมวลชน \n(๑๕) สถานสงเคราะห์หรือรับเลี้ยงสัตว์ \n(๑๖) ตลาดที่มีพื้นที่ประกอบการเกิน ๑,๐๐๐ ตารางเมตร เว้นแต่ \n(ก) ตลาดที่มีพื้นที่ประกอบการเกิน ๑,๐๐๐ ตารางเมตร แต่ไม่เกิน ๒,๕๐๐ ตารางเมตร ที่ตั้งอยู่ริม\nถนนสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๑๒ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบ\nสถานีรถไฟฟ้าขนส่งมวลชน \n(ข) ตลาดที่มีพื้นที่ประกอบการเกิน ๒,๕๐๐ ตารางเมตร แต่ไม่เกิน ๕,๐๐๐ ตารางเมตร ที่ตั้งอยู่ริม\nถนนสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๓๐ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบ\nสถานีรถไฟฟ้าขนส่งมวลชน \n(๑๗) โรงฆ่าสัตว์หรือโรงพักสัตว์ตามกฎหมายว่าด้วยการควบคุมการฆ่าสัตว์และจ าหน่ายเนื้อสัตว์ \n(๑๘) ไซโลเก็บผลิตผลทางการเกษตร \n(๑๙) สถานีขนส่งผู้โดยสาร เว้นแต่ที่ตั้งอยู่ริมถนนสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๑๖ เมตร หรือ\nตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบสถานีรถไฟฟ้าขนส่งมวลชน"
+      },
+      {
+        "page": 4,
+        "text_th": "หน้า ๔ \n(๒๐) สวนสนุก เว้นแต่ที่ตั้งอยู่ริมถนนสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๓๐ เมตร หรือตั้งอยู่\nภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบสถานีรถไฟฟ้าขนส่งมวลชน และมีที่ว่างโดยรอบจากแนวเขตที่ดิน\nไม่น้อยกว่า ๑๒ เมตร เพื่อปลูกต้นไม้ หรือที่ด าเนินการอยู่ในอาคารพาณิชยกรรม \n(๒๑) สวนสัตว์ \n(๒๒) สนามแข่งรถ \n(๒๓) สนามแข่งม้า \n(๒๔) สนามยิงปืน \n(๒๕) สถานศึกษาระดับอุดมศึกษาและอาชีวศึกษา เว้นแต่ที่ตั้งอยู่ริมถนนสาธารณะที่มีขนาดเขตทางไม่\nน้อยกว่า ๑๖ เมตร หรือตั้งอยู่ภายในระยะ ๕๐๐ เมตร จากบริเวณโดยรอบสถานีรถไฟฟ้าขนส่งมวลชน \n(๒๖) การก าจัดสิ่งปฏิกูลและมูลฝอย \n(๒๗) การก าจัดวัตถุอันตรายตามกฎหมายว่าด้วยวัตถุอันตราย \n(๒๘) การซื้อขายหรือเก็บชิ้นส่วนเครื่องจักรกลเก่า \n(๒๙) การซื้อขายหรือเก็บเศษวัสดุที่มีพื้นที่ประกอบการเกิน ๑๐๐ ตารางเมตร \n(๓๐) ที่พักอาศัยชั่วคราวส าหรับคนงาน เว้นแต่ที่ตั้งอยู่ในหน่วยงานก่อสร้างหรือภายในระยะ ๒๐๐ \nเมตร จากบริเวณเขตก่อสร้างเพื่อประโยชน์แก่โครงการก่อสร้างนั้น \nการใช้ประโยชน์ที่ดินประเภทนี้ที่ไม่ใช่เพื่อการอยู่อาศัยประเภทบ้านเดี่ยวและบ้านแฝดให้เป็นไป\nดังต่อไปนี้ \n(๑) มีอัตราส่วนพื้นที่อาคารรวมต่อพื้นที่ดินไม่เกิน ๗ : ๑ ทั้งนี้ ที่ดินแปลงใดที่ได้ใช้ประโยชน์แล้ว หากมี\nการแบ่งแยกหรือแบ่งโอนไม่ว่าจะกี่ครั้งก็ตาม อัตราส่วนพื้นที่อาคารรวมต่อพื้นที่ดินของที่ดินแปลงที่เกิดจากการ\nแบ่งแยกหรือแบ่งโอนทั้งหมดรวมกันต้องไม่เกิน ๗ : ๑ \n(๒) มีอัตราส่วนของที่ว่างต่อพื้นที่อาคารรวมไม่น้อยกว่าร้อยละสี่จุดห้า แต่อัตราส่วนของที่ว่างต้องไม่ต่ า\nกว่าเกณฑ์ขั้นต่ าของที่ว่างอันปราศจากสิ่งปกคลุมตามกฎหมายว่าด้วยการควบคุมอาคาร ทั้งนี้ ที่ดินแปลงใดที่ได้\nใช้ประโยชน์แล้ว หากมีการแบ่งแยกหรือแบ่งโอนไม่ว่าจะกี่ครั้งก็ตาม อัตราส่วนของที่ว่างต่อพื้นที่อาคารรวมของ\nที่ดินแปลงที่เกิดจากการแบ่งแยกหรือแบ่งโอนทั้งหมดรวมกันต้องไม่น้อยกว่าร้อยละสี่จุดห้า และให้มีพื้นที่น้ าซึม\nผ่านได้เพื่อปลูกต้นไม้ไม่น้อยกว่าร้อยละห้าสิบของพื้นที่ว่าง"
+      },
+      {
+        "page": 5,
+        "text_th": "หน้า ๕ \nข้อ ๕๓ ในที่ดินประเภท ย. ๘ ถึง ย. ๑๐ และประเภท พ. ๒ ถึง พ. ๕ การใช้ประโยชน์ที่ดินประเภท\nอาคารสาธารณะตามกฎหมายว่าด้วยการควบคุมอาคาร หากเจ้าของที่ดินหรือผู้ประกอบการได้จัดให้มีพื้นที่โล่ง\nเพื่อประโยชน์สาธารณะหรือสวนสาธารณะในแปลงที่ดินที่ขออนุญาตให้มีอัตราส่วนพื้นที่อาคารรวมต่อพื้นที่ดิน\nเพิ่มได้ไม่เกินร้อยละยี่สิบ โดยพื้นที่อาคารรวมที่เพิ่มขึ้นต้องไม่เกินห้าเท่าของพื้นที่โล่งเพื่อประโยชน์สาธารณะ\nหรือสวนสาธารณะที่จัดให้มีขึ้น \nพื้นที่โล่งเพื่อประโยชน์สาธารณะหรือสวนสาธารณะตามวรรคหนึ่ง ไม่รวมถึงที่ว่างอันปราศจากสิ่งปก\nคลุมตามที่กฎหมายว่าด้วยการควบคุมอาคารก าหนด"
+      }
+    ],
+    "footnotes": {
+      "ก": {
+        "th": "FAR (Floor Area Ratio) \"อัตราส่วนพื้นที่อาคารรวมต่อพื้นที่ดิน\" หมายความว่า อัตราส่วนพื้นที่อาคารรวมทุกชั้นของอาคารทุกหลังต่อพื้นที่ดินที่ใช้เป็นที่ตั้งอาคาร",
+        "en": "FAR (Floor Area Ratio): ratio of total gross floor area of all floors of all buildings to the land area of the building site."
+      },
+      "ข": {
+        "th": "OSR (Open Space Ratio) \"อัตราส่วนของที่ว่างต่อพื้นที่อาคารรวม\" หมายความว่า อัตราส่วนของที่ว่างอันปราศจากสิ่งปกคลุมต่อพื้นที่อาคารรวมทุกชั้นของอาคารทุกหลังที่ก่อสร้างในที่ดินแปลงเดียวกัน",
+        "en": "OSR (Open Space Ratio): ratio of unencumbered open space to the total gross floor area of all floors of all buildings built on the same land plot."
+      },
+      "ค": {
+        "th": "ระยะร่นรอบอาคาร ไม่ใช้บังคับกับบ้านเดี่ยวที่มีขนาดแปลงที่ดินน้อยกว่าแปลงละ 40 ตร.ว. หรือมีด้านใดด้านหนึ่งน้อยกว่า 6 ม. ซึ่งมีการแบ่งแยกหรือแบ่งโอนก่อนกฎกระทรวงใช้บังคับ",
+        "en": "Perimeter setbacks do not apply to single houses on plots < 40 sq.wah or with any side < 6 m subdivided/transferred before the Ministerial Regulation took effect."
+      },
+      "ง": {
+        "th": "บ้านแถว ห้องแถว และตึกแถว ให้มีระยะถอยร่นไม่น้อยกว่า 6 ม.",
+        "en": "Townhouses and shophouses must have a front setback of not less than 6 m."
+      },
+      "จ": {
+        "th": "บ้านแถว ห้องแถว และตึกแถว ให้มีขนาดต่ำสุดของแปลงที่ดินไม่น้อยกว่า 20 ตร.ว.",
+        "en": "Townhouses and shophouses must have a minimum plot size of not less than 20 sq.wah."
+      }
+    },
+    "condition_codes": {
+      "": {
+        "status": "permitted",
+        "th": "อนุญาต",
+        "en": "Permitted (subject to general building law)"
+      },
+      "x": {
+        "status": "prohibited",
+        "th": "ไม่อนุญาต",
+        "en": "Prohibited"
+      },
+      "1*": {
+        "status": "conditional",
+        "min_road_width_m": 10,
+        "transit_radius_m": 500,
+        "th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 10 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "en": "Fronting a road with right-of-way >= 10 m, or within 500 m of a mass transit station"
+      },
+      "1": {
+        "status": "conditional",
+        "min_road_width_m": 12,
+        "transit_radius_m": 500,
+        "th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 12 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "en": "Fronting a road with right-of-way >= 12 m, or within 500 m of a mass transit station"
+      },
+      "2": {
+        "status": "conditional",
+        "min_road_width_m": 16,
+        "transit_radius_m": 500,
+        "th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 16 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "en": "Fronting a road with right-of-way >= 16 m, or within 500 m of a mass transit station"
+      },
+      "3": {
+        "status": "conditional",
+        "min_road_width_m": 30,
+        "transit_radius_m": 500,
+        "th": "ตั้งอยู่ริมถนนที่มีเขตทางไม่น้อยกว่า 30 ม. หรืออยู่ในระยะ 500 ม. จากสถานีรถไฟฟ้าขนส่งมวลชน",
+        "en": "Fronting a road with right-of-way >= 30 m, or within 500 m of a mass transit station"
+      },
+      "4": {
+        "status": "conditional",
+        "th": "เงื่อนไขเรื่องที่ตั้ง",
+        "en": "Location condition"
+      },
+      "5": {
+        "status": "conditional",
+        "th": "เงื่อนไขความเกี่ยวเนื่องของกิจกรรม",
+        "en": "Activity-linkage condition"
+      },
+      "6": {
+        "status": "conditional",
+        "th": "เงื่อนไขภายใต้การควบคุม/อนุญาต กทม.",
+        "en": "Subject to BMA control/permission"
+      },
+      "7": {
+        "status": "conditional",
+        "th": "เงื่อนไขทดแทนของเดิม",
+        "en": "Replacement of existing facility only"
+      },
+      "8": {
+        "status": "conditional",
+        "th": "เงื่อนไขเรื่องขนาด/ระดับการบริการ",
+        "en": "Size / service-level condition"
+      },
+      "9": {
+        "status": "conditional",
+        "th": "เงื่อนไขตามบัญชีท้ายกฎกระทรวงฯ",
+        "en": "Subject to Ministerial Regulation Appendix"
+      },
+      "10": {
+        "status": "conditional",
+        "th": "เงื่อนไขตั้งชั่วคราวในหน่วยสถานที่ก่อสร้างหรือบริเวณใกล้เคียง",
+        "en": "Temporary at construction site or nearby"
+      },
+      "11": {
+        "status": "conditional",
+        "th": "กิจการบางประเภทที่ระบุไว้ในกฎกระทรวงฯ",
+        "en": "Specific categories specified in the Ministerial Regulation"
+      }
+    },
+    "sources": {
+      "gis_layer": "https://cpudgiportal.bangkok.go.th/arcgis/rest/services/GI_Platform/กฎหมายผังเมือง/MapServer/1",
+      "law_pdf_url": "https://drive.google.com/file/d/1NZV8f3d6u-pZv7fU0OE-QAww84zK_-Lc/view?usp=sharing",
+      "law_pdf_local": "data/zone_rules/raw_pdfs/law_1NZV8f3d6u-pZv7fU0OE-QAww84zK_-Lc.pdf",
+      "master_table_url": "https://drive.google.com/file/d/1dyrwnPD7xkb5HqJSX4K2PHTDN5LTokYp/view?usp=sharing",
+      "master_table_local": "data/zone_rules/raw_pdfs/table_1dyrwnPD7xkb5HqJSX4K2PHTDN5LTokYp.pdf",
+      "gazette_citation_th": "ราชกิจจานุเบกษา ฉบับกฤษฎีกา เล่ม ๑๓๐ ตอนที่ ๔๑ ก ลงวันที่ ๑๖ พฤษภาคม ๒๕๕๖",
+      "gazette_citation_en": "Royal Gazette, Decree Volume 130, Part 41 Kor, dated 16 May B.E. 2556 (2013)"
+    },
+    "unpopulated_fields_note": "Fields set to null in envelope_controls_in_bcp_pdf (setbacks, max_height, min_lot_size, EIA, airport) are not defined in the Bangkok Comprehensive Plan (B.E. 2556) PDF for พ.3; they are governed separately by Thailand's Building Control Act B.E. 2522 and national environmental/aviation regulations."
+  }
+}

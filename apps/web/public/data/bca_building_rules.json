@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.0-strict-normalized",
+  "legislation": "BUILDING_CONTROL_ACT_BE_2522",
+  "height_envelope_rules": {
+    "road_height_plane_multiplier": { "value": 2.0, "unit": "ratio" },
+    "road_height_plane_reference": "OPPOSITE_PUBLIC_ROAD_BOUNDARY",
+    "narrow_road_threshold": { "value": 6.0, "unit": "m" },
+    "narrow_road_centerline_setback": { "value": 3.0, "unit": "m" },
+    "corner_lot_uses_wider_road": true,
+    "corner_lot_narrower_road_extension_limit": { "value": 60.0, "unit": "m" }
+  },
+  "setback_tiers": [
+    {
+      "tier_id": "LOW_RISE_LE_9M",
+      "height_max": { "value": 9.0, "unit": "m" },
+      "gfa_max": { "value": 9999.99, "unit": "sqm" },
+      "side_rear_setback_with_openings": { "value": 2.0, "unit": "m" },
+      "side_rear_setback_solid_wall": { "value": 0.5, "unit": "m" },
+      "all_around_fire_setback": null
+    },
+    {
+      "tier_id": "MID_RISE_9M_TO_23M",
+      "height_min_exclusive": { "value": 9.0, "unit": "m" },
+      "height_max_exclusive": { "value": 23.0, "unit": "m" },
+      "gfa_max": { "value": 9999.99, "unit": "sqm" },
+      "side_rear_setback_with_openings": { "value": 3.0, "unit": "m" },
+      "side_rear_setback_solid_wall": null,
+      "all_around_fire_setback": null
+    },
+    {
+      "tier_id": "HIGH_RISE_OR_EXTRA_LARGE",
+      "height_min_inclusive": { "value": 23.0, "unit": "m" },
+      "gfa_min_inclusive": { "value": 10000.0, "unit": "sqm" },
+      "side_rear_setback_with_openings": { "value": 6.0, "unit": "m" },
+      "side_rear_setback_solid_wall": { "value": 6.0, "unit": "m" },
+      "all_around_fire_setback": { "value": 6.0, "unit": "m" }
+    }
+  ],
+  "road_width_gates": [
+    {
+      "gate_id": "HIGH_RISE_OR_EXTRA_LARGE_10K_TO_30K",
+      "trigger_height_min": { "value": 23.0, "unit": "m" },
+      "trigger_gfa_min": { "value": 10000.0, "unit": "sqm" },
+      "trigger_gfa_max": { "value": 30000.0, "unit": "sqm" },
+      "min_public_road_width": { "value": 10.0, "unit": "m" },
+      "min_road_frontage_length": null
+    },
+    {
+      "gate_id": "MASSIVE_EXTRA_LARGE_GT_30K",
+      "trigger_height_min": null,
+      "trigger_gfa_min_exclusive": { "value": 30000.0, "unit": "sqm" },
+      "min_public_road_width": { "value": 18.0, "unit": "m" },
+      "min_road_frontage_length": { "value": 12.0, "unit": "m" }
+    }
+  ],
+  "bca_open_space_minimums": {
+    "residential": { "value": 30.0, "unit": "percent_of_plot_footprint" },
+    "commercial": { "value": 10.0, "unit": "percent_of_plot_footprint" }
+  },
+  "metadata": {
+    "regulations": [
+      "Ministerial Regulation No. 55 (B.E. 2543 / 2000) under Building Control Act B.E. 2522 (Clauses 33, 41, 44, 45, 46, 50)",
+      "Ministerial Regulation No. 33 (B.E. 2535 / 1992) under Building Control Act B.E. 2522 (High-Rise >= 23m & Extra-Large >= 10,000 sq.m.)"
+    ],
+    "sources": [
+      "Thailand Building Control Act B.E. 2522 (1979)",
+      "Lorenz & Partners Thailand Construction & Zoning Guides",
+      "JICA Bangkok Urban Planning Reference",
+      "IIBH / Thailand Law Online Ministerial Regulation No. 55 & No. 33 Summaries"
+    ],
+    "notes": "Both Building Control Act rules and Bangkok Comprehensive Plan (พ.3) rules apply simultaneously; the stricter constraint governs."
+  }
+}

@@ -1,0 +1,5190 @@
+{
+  "type": "FeatureCollection",
+  "source": {
+    "provider": "OpenStreetMap via Overpass API",
+    "url": "https://overpass-api.de/api/interpreter",
+    "retrieved_utc": "2026-12-06T16:22:09.406785+00:00"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5299374,
+          13.7794448
+        ]
+      },
+      "properties": {
+        "osm_id": 70753469,
+        "name": "สามเสน",
+        "name_en": "Sam Sen",
+        "name_th": "สามเสน",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3243341,
+          13.8025019
+        ]
+      },
+      "properties": {
+        "osm_id": 249644272,
+        "name": "ศาลายา",
+        "name_en": "Sala Ya",
+        "name_th": "ศาลายา",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5214619,
+          13.7192683
+        ]
+      },
+      "properties": {
+        "osm_id": 257066779,
+        "name": "สุรศักดิ์",
+        "name_en": "Surasak",
+        "name_th": "สุรศักดิ์",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.529325,
+          13.7237969
+        ]
+      },
+      "properties": {
+        "osm_id": 257066790,
+        "name": "ช่องนนทรี",
+        "name_en": "Chong Nonsi",
+        "name_th": "ช่องนนทรี",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5394496,
+          13.7394708
+        ]
+      },
+      "properties": {
+        "osm_id": 257066809,
+        "name": "ราชดำริ",
+        "name_en": "Ratchadamri",
+        "name_th": "ราชดำริ",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5142128,
+          13.7187781
+        ]
+      },
+      "properties": {
+        "osm_id": 257067085,
+        "name": "สะพานตากสิน",
+        "name_en": "Saphan Taksin",
+        "name_th": "สะพานตากสิน",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5247073,
+          13.7665394
+        ]
+      },
+      "properties": {
+        "osm_id": 259723396,
+        "name": "จิตรลดา",
+        "name_en": "Chitlada",
+        "name_th": "จิตรลดา",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.517135,
+          13.7375708
+        ]
+      },
+      "properties": {
+        "osm_id": 280179404,
+        "name": "หัวลำโพง",
+        "name_en": "Hua Lamphong",
+        "name_th": "หัวลำโพง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5652968,
+          13.7578558
+        ]
+      },
+      "properties": {
+        "osm_id": 280179427,
+        "name": "พระราม 9",
+        "name_en": "Phra Ram 9",
+        "name_th": "พระราม 9",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5599134,
+          13.7226725
+        ]
+      },
+      "properties": {
+        "osm_id": 280179448,
+        "name": "ศูนย์การประชุมแห่งชาติสิริกิติ์",
+        "name_en": "Queen Sirikit National Convention Centre",
+        "name_th": "ศูนย์การประชุมแห่งชาติสิริกิติ์",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5457249,
+          13.7256066
+        ]
+      },
+      "properties": {
+        "osm_id": 280222462,
+        "name": "ลุมพินี",
+        "name_en": "Lumphini",
+        "name_th": "ลุมพินี",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5735662,
+          13.7786878
+        ]
+      },
+      "properties": {
+        "osm_id": 280239009,
+        "name": "ห้วยขวาง",
+        "name_en": "Huai Khwang",
+        "name_th": "ห้วยขวาง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5740802,
+          13.7894929
+        ]
+      },
+      "properties": {
+        "osm_id": 280239362,
+        "name": "สุทธิสาร",
+        "name_en": "Sutthisan",
+        "name_th": "สุทธิสาร",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5745559,
+          13.7990048
+        ]
+      },
+      "properties": {
+        "osm_id": 280239363,
+        "name": "รัชดาภิเษก",
+        "name_en": "Ratchadaphisek",
+        "name_th": "รัชดาภิเษก",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5701188,
+          13.7661576
+        ]
+      },
+      "properties": {
+        "osm_id": 280240574,
+        "name": "ศูนย์วัฒนธรรมแห่งประเทศไทย",
+        "name_en": "Thailand Cultural Centre",
+        "name_th": "ศูนย์วัฒนธรรมแห่งประเทศไทย",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5728702,
+          13.806503
+        ]
+      },
+      "properties": {
+        "osm_id": 280240577,
+        "name": "ลาดพร้าว",
+        "name_en": "Lat Phrao",
+        "name_th": "ลาดพร้าว",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5614634,
+          13.8128808
+        ]
+      },
+      "properties": {
+        "osm_id": 280240580,
+        "name": "พหลโยธิน",
+        "name_en": "Phahon Yothin",
+        "name_th": "พหลโยธิน",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5532845,
+          13.8029643
+        ]
+      },
+      "properties": {
+        "osm_id": 280240585,
+        "name": "สวนจตุจักร",
+        "name_en": "Chatuchak Park",
+        "name_th": "สวนจตุจักร",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5478837,
+          13.7979484
+        ]
+      },
+      "properties": {
+        "osm_id": 280240589,
+        "name": "กำแพงเพชร",
+        "name_en": "Kamphaeng Phet",
+        "name_th": "กำแพงเพชร",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5543696,
+          13.7221264
+        ]
+      },
+      "properties": {
+        "osm_id": 280729450,
+        "name": "คลองเตย",
+        "name_en": "Khlong Toei",
+        "name_th": "คลองเตย",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4859681,
+          13.7192426
+        ]
+      },
+      "properties": {
+        "osm_id": 305693940,
+        "name": "โพธิ์นิมิตร",
+        "name_en": "Pho Nimit",
+        "name_th": "โพธิ์นิมิตร",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4766912,
+          13.7142201
+        ]
+      },
+      "properties": {
+        "osm_id": 340133002,
+        "name": "ตลาดพลู",
+        "name_en": "Talat Phlu",
+        "name_th": "ตลาดพลู",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4951594,
+          13.7210816
+        ]
+      },
+      "properties": {
+        "osm_id": 443815142,
+        "name": "วงเวียนใหญ่",
+        "name_en": "Wongwian Yai",
+        "name_th": "วงเวียนใหญ่",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5027176,
+          13.7209307
+        ]
+      },
+      "properties": {
+        "osm_id": 443815144,
+        "name": "กรุงธนบุรี",
+        "name_en": "Krung Thon Buri",
+        "name_th": "กรุงธนบุรี",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6887408,
+          13.7329355
+        ]
+      },
+      "properties": {
+        "osm_id": 444979563,
+        "name": "บ้านทับช้าง",
+        "name_en": "Ban Thap Chang",
+        "name_th": "บ้านทับช้าง",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5343416,
+          13.7285677
+        ]
+      },
+      "properties": {
+        "osm_id": 451697335,
+        "name": "ศาลาแดง",
+        "name_en": "Sala Daeng",
+        "name_th": "ศาลาแดง",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4476577,
+          13.683249
+        ]
+      },
+      "properties": {
+        "osm_id": 674670289,
+        "name": "วัดสิงห์",
+        "name_en": "Wat Sing",
+        "name_th": "วัดสิงห์",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4780183,
+          13.7208188
+        ]
+      },
+      "properties": {
+        "osm_id": 674670328,
+        "name": "ตลาดพลู",
+        "name_en": "Talat Phlu",
+        "name_th": "ตลาดพลู",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4912323,
+          13.7243925
+        ]
+      },
+      "properties": {
+        "osm_id": 674670334,
+        "name": "วงเวียนใหญ่",
+        "name_en": "Wongwian Yai",
+        "name_th": "วงเวียนใหญ่",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6452618,
+          13.7380166
+        ]
+      },
+      "properties": {
+        "osm_id": 970112998,
+        "name": "หัวหมาก",
+        "name_en": "Hua Mak",
+        "name_th": "หัวหมาก",
+        "operator": "เอเชียเอราวัน",
+        "network": "ARL",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4689032,
+          13.7130228
+        ]
+      },
+      "properties": {
+        "osm_id": 1113055052,
+        "name": "วุฒากาศ",
+        "name_en": "Wutthakat",
+        "name_th": "วุฒากาศ",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3982295,
+          13.6391391
+        ]
+      },
+      "properties": {
+        "osm_id": 1183545761,
+        "name": "รางโพธิ์",
+        "name_en": "Rang Pho",
+        "name_th": "รางโพธิ์",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5497114,
+          13.7938228
+        ]
+      },
+      "properties": {
+        "osm_id": 1285516977,
+        "name": "สะพานควาย",
+        "name_en": "Saphan Khwai",
+        "name_th": "สะพานควาย",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7828969,
+          13.7284244
+        ]
+      },
+      "properties": {
+        "osm_id": 1347844713,
+        "name": "หัวตะเข้",
+        "name_en": "Hua Takhe",
+        "name_th": "หัวตะเข้",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5473663,
+          13.7538606
+        ]
+      },
+      "properties": {
+        "osm_id": 1637548696,
+        "name": "มักกะสัน",
+        "name_en": "Makkasan",
+        "name_th": "มักกะสัน",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5342199,
+          13.7456236
+        ]
+      },
+      "properties": {
+        "osm_id": 1692209237,
+        "name": "สยาม",
+        "name_en": "Siam",
+        "name_th": "สยาม",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5538827,
+          13.7139136
+        ]
+      },
+      "properties": {
+        "osm_id": 1692810681,
+        "name": "แม่น้ำ",
+        "name_en": "Mae Nam",
+        "name_th": "แม่น้ำ",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5400288,
+          13.8041152
+        ]
+      },
+      "properties": {
+        "osm_id": 1724588735,
+        "name": "ชุมทางบางซื่อ",
+        "name_en": "Bang Sue Junction",
+        "name_th": "ชุมทางบางซื่อ",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7486161,
+          13.7275108
+        ]
+      },
+      "properties": {
+        "osm_id": 1726307666,
+        "name": "ลาดกระบัง",
+        "name_en": "Lat Krabang",
+        "name_th": "ลาดกระบัง",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7182023,
+          13.7296481
+        ]
+      },
+      "properties": {
+        "osm_id": 1726307669,
+        "name": "ซอยวัดลานบุญ",
+        "name_en": "Soi Wat Lan Boon",
+        "name_th": "ซอยวัดลานบุญ",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7754678,
+          13.7281797
+        ]
+      },
+      "properties": {
+        "osm_id": 2013379450,
+        "name": "พระจอมเกล้า",
+        "name_en": "Phra Chom Klao",
+        "name_th": "พระจอมเกล้า",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4740422,
+          13.7296466
+        ]
+      },
+      "properties": {
+        "osm_id": 2094758805,
+        "name": "ท่าพระ",
+        "name_en": "Tha Phra",
+        "name_th": "ท่าพระ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4732959,
+          13.7633253
+        ]
+      },
+      "properties": {
+        "osm_id": 2094758837,
+        "name": "บางขุนนนท์",
+        "name_en": "Bang Khun Non",
+        "name_th": "บางขุนนนท์",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3712238,
+          13.8008794
+        ]
+      },
+      "properties": {
+        "osm_id": 2122824255,
+        "name": "ศาลาธรรมสพน์",
+        "name_en": "Sala Thammasop",
+        "name_th": "ศาลาธรรมสพน์",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.440083,
+          13.789269
+        ]
+      },
+      "properties": {
+        "osm_id": 3641278609,
+        "name": "ชุมทางตลิ่งชัน",
+        "name_en": "Taling Chan Junction",
+        "name_th": "ชุมทางตลิ่งชัน",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4707092,
+          13.7401714
+        ]
+      },
+      "properties": {
+        "osm_id": 3801037850,
+        "name": "จรัญฯ 13",
+        "name_en": "Charan 13",
+        "name_th": "จรัญฯ 13",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5048882,
+          13.7924113
+        ]
+      },
+      "properties": {
+        "osm_id": 3801037852,
+        "name": "บางพลัด",
+        "name_en": "Bang Phlat",
+        "name_th": "บางพลัด",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4852556,
+          13.777382
+        ]
+      },
+      "properties": {
+        "osm_id": 3801037853,
+        "name": "บางยี่ขัน",
+        "name_en": "Bang Yi Khan",
+        "name_th": "บางยี่ขัน",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5097864,
+          13.7989803
+        ]
+      },
+      "properties": {
+        "osm_id": 3801037855,
+        "name": "บางอ้อ",
+        "name_en": "Bang O",
+        "name_th": "บางอ้อ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4223368,
+          13.7119437
+        ]
+      },
+      "properties": {
+        "osm_id": 3801037856,
+        "name": "บางแค",
+        "name_en": "Bang Khae",
+        "name_th": "บางแค",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5210254,
+          13.8064091
+        ]
+      },
+      "properties": {
+        "osm_id": 3801040557,
+        "name": "บางโพ",
+        "name_en": "Bang Pho",
+        "name_th": "บางโพ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4650788,
+          13.7246179
+        ]
+      },
+      "properties": {
+        "osm_id": 3801040558,
+        "name": "บางไผ่",
+        "name_en": "Bang Phai",
+        "name_th": "บางไผ่",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.434326,
+          13.7129105
+        ]
+      },
+      "properties": {
+        "osm_id": 3801040559,
+        "name": "ภาษีเจริญ",
+        "name_en": "Phasi Charoen",
+        "name_th": "ภาษีเจริญ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4094849,
+          13.7108774
+        ]
+      },
+      "properties": {
+        "osm_id": 3801040561,
+        "name": "หลักสอง",
+        "name_en": "Lak Song",
+        "name_th": "หลักสอง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4454508,
+          13.7155591
+        ]
+      },
+      "properties": {
+        "osm_id": 3801040564,
+        "name": "เพชรเกษม 48",
+        "name_en": "Phetkasem 48",
+        "name_th": "เพชรเกษม 48",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5967316,
+          13.8752766
+        ]
+      },
+      "properties": {
+        "osm_id": 3805378261,
+        "name": "วัดพระศรีมหาธาตุ",
+        "name_en": "Wat Phra Sri Mahathat",
+        "name_th": null,
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4774423,
+          13.7921877
+        ]
+      },
+      "properties": {
+        "osm_id": 4390539966,
+        "name": "บางบำหรุ",
+        "name_en": "Bang Bamru",
+        "name_th": "บางบำหรุ",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5149681,
+          13.8395295
+        ]
+      },
+      "properties": {
+        "osm_id": 5222817654,
+        "name": "แยกติวานนท์",
+        "name_en": "Yaek Tiwanon",
+        "name_th": "แยกติวานนท์",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.526496,
+          13.8298636
+        ]
+      },
+      "properties": {
+        "osm_id": 5222817655,
+        "name": "วงศ์สว่าง",
+        "name_en": "Wong Sawang",
+        "name_th": "วงศ์สว่าง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5324581,
+          13.820081
+        ]
+      },
+      "properties": {
+        "osm_id": 5222817656,
+        "name": "บางซ่อน",
+        "name_en": "Bang Son",
+        "name_th": "บางซ่อน",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4082161,
+          13.8924338
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843674,
+        "name": "คลองบางไผ่",
+        "name_en": "Khlong Bang Phai",
+        "name_th": "คลองบางไผ่",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.409287,
+          13.8810117
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843675,
+        "name": "ตลาดบางใหญ่",
+        "name_en": "Talad Bang Yai",
+        "name_th": "ตลาดบางใหญ่",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4193624,
+          13.8746749
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843676,
+        "name": "สามแยกบางใหญ่",
+        "name_en": "Sam Yaek Bang Yai",
+        "name_th": "สามแยกบางใหญ่",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4338011,
+          13.8757677
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843677,
+        "name": "บางพลู",
+        "name_en": "Bang Phlu",
+        "name_th": "บางพลู",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4449359,
+          13.876607
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843678,
+        "name": "บางรักใหญ่",
+        "name_en": "Bang Rak Yai",
+        "name_th": "บางรักใหญ่",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4559653,
+          13.8748084
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843679,
+        "name": "บางรักน้อยท่าอิฐ",
+        "name_en": "Bang Rak Noi Tha It",
+        "name_th": "บางรักน้อยท่าอิฐ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4666922,
+          13.8705112
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843680,
+        "name": "ไทรม้า",
+        "name_en": "Sai Ma",
+        "name_th": "ไทรม้า",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4801284,
+          13.8702897
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843681,
+        "name": "สะพานพระนั่งเกล้า",
+        "name_en": "Phra Nang Klao Bridge",
+        "name_th": "สะพานพระนั่งเกล้า",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4940765,
+          13.865961
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843682,
+        "name": "แยกนนทบุรี 1",
+        "name_en": "Yaek Nonthaburi 1",
+        "name_th": "แยกนนทบุรี 1",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5046524,
+          13.8616527
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843683,
+        "name": "บางกระสอ",
+        "name_en": "Bang Krasor",
+        "name_th": "บางกระสอ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5130671,
+          13.8601736
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843684,
+        "name": "ศูนย์ราชการนนทบุรี",
+        "name_en": "Nonthaburi Civic Center",
+        "name_th": null,
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5147152,
+          13.8485312
+        ]
+      },
+      "properties": {
+        "osm_id": 5222843685,
+        "name": "กระทรวงสาธารณสุข",
+        "name_en": "Ministry of Public Health",
+        "name_th": "กระทรวงสาธารณสุข",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5537913,
+          13.8025991
+        ]
+      },
+      "properties": {
+        "osm_id": 5388599065,
+        "name": "หมอชิต",
+        "name_en": "Mo Chit",
+        "name_th": "หมอชิต",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5446201,
+          13.7797077
+        ]
+      },
+      "properties": {
+        "osm_id": 5388607091,
+        "name": "อารีย์",
+        "name_en": "Ari",
+        "name_th": "อารีย์",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5338214,
+          13.7569644
+        ]
+      },
+      "properties": {
+        "osm_id": 5388610344,
+        "name": "พญาไท",
+        "name_en": "Phaya Thai",
+        "name_th": "พญาไท",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5315534,
+          13.7518605
+        ]
+      },
+      "properties": {
+        "osm_id": 5388611982,
+        "name": "ราชเทวี",
+        "name_en": "Ratchathewi",
+        "name_th": "ราชเทวี",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5420729,
+          13.7726225
+        ]
+      },
+      "properties": {
+        "osm_id": 5388638318,
+        "name": "สนามเป้า",
+        "name_en": "Sanam Pao",
+        "name_th": "สนามเป้า",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6018056,
+          13.6611846
+        ]
+      },
+      "properties": {
+        "osm_id": 5391599348,
+        "name": "แบริ่ง",
+        "name_en": "Bearing",
+        "name_th": "แบริ่ง",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6046633,
+          13.668138
+        ]
+      },
+      "properties": {
+        "osm_id": 5391610964,
+        "name": "บางนา",
+        "name_en": "Bang Na",
+        "name_th": "บางนา",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5912365,
+          13.7151693
+        ]
+      },
+      "properties": {
+        "osm_id": 5391610985,
+        "name": "พระโขนง",
+        "name_en": "Phra Khanong",
+        "name_th": "พระโขนง",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": "Sukhumvit Line",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5370529,
+          13.7627589
+        ]
+      },
+      "properties": {
+        "osm_id": 5391611863,
+        "name": "อนุสาวรีย์ชัยสมรภูมิ",
+        "name_en": "Victory Monument",
+        "name_th": "อนุสาวรีย์ชัยสมรภูมิ",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6094698,
+          13.6798746
+        ]
+      },
+      "properties": {
+        "osm_id": 5391613497,
+        "name": "อุดมสุข",
+        "name_en": "Udom Suk",
+        "name_th": "อุดมสุข",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6089963,
+          13.689279
+        ]
+      },
+      "properties": {
+        "osm_id": 5391616767,
+        "name": "ปุณณวิถี",
+        "name_en": "Punnawithi",
+        "name_th": "ปุณณวิถี",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6053402,
+          13.6967594
+        ]
+      },
+      "properties": {
+        "osm_id": 5391618414,
+        "name": "บางจาก",
+        "name_en": "Bang Chak",
+        "name_th": "บางจาก",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.601004,
+          13.7056249
+        ]
+      },
+      "properties": {
+        "osm_id": 5391620400,
+        "name": "อ่อนนุช",
+        "name_en": "On Nut",
+        "name_th": "อ่อนนุช",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5603571,
+          13.7370432
+        ]
+      },
+      "properties": {
+        "osm_id": 5391625873,
+        "name": "อโศก",
+        "name_en": "Asok",
+        "name_th": "อโศก",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5785054,
+          13.7242264
+        ]
+      },
+      "properties": {
+        "osm_id": 5391626092,
+        "name": "ทองหล่อ",
+        "name_en": "Thong Lo",
+        "name_th": "ทองหล่อ",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5697129,
+          13.7304345
+        ]
+      },
+      "properties": {
+        "osm_id": 5391626093,
+        "name": "พร้อมพงษ์",
+        "name_en": "Phrom Phong",
+        "name_th": "พร้อมพงษ์",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5554291,
+          13.7405358
+        ]
+      },
+      "properties": {
+        "osm_id": 5391628766,
+        "name": "นานา",
+        "name_en": "Nana",
+        "name_th": "นานา",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5489762,
+          13.7430684
+        ]
+      },
+      "properties": {
+        "osm_id": 5391631777,
+        "name": "เพลินจิต",
+        "name_en": "Phloen Chit",
+        "name_th": "เพลินจิต",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5430684,
+          13.7440974
+        ]
+      },
+      "properties": {
+        "osm_id": 5391636575,
+        "name": "ชิดลม",
+        "name_en": "Chit Lom",
+        "name_th": "ชิดลม",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5957857,
+          13.6464875
+        ]
+      },
+      "properties": {
+        "osm_id": 5391659126,
+        "name": "สำโรง",
+        "name_en": "Samrong",
+        "name_th": "สำโรง",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.561498,
+          13.7374671
+        ]
+      },
+      "properties": {
+        "osm_id": 5391691787,
+        "name": "สุขุมวิท",
+        "name_en": "Sukhumvit",
+        "name_th": "สุขุมวิท",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.585111,
+          13.7195385
+        ]
+      },
+      "properties": {
+        "osm_id": 5405616025,
+        "name": "เอกมัย",
+        "name_en": "Ekkamai",
+        "name_th": "เอกมัย",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5896967,
+          13.7443083
+        ]
+      },
+      "properties": {
+        "osm_id": 5472737123,
+        "name": "คลองตัน",
+        "name_en": "Khlong Tan",
+        "name_th": "คลองตัน",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5090694,
+          13.7264621
+        ]
+      },
+      "properties": {
+        "osm_id": 5812248586,
+        "name": "เจริญนคร",
+        "name_en": "Charoen Nakhon",
+        "name_th": "เจริญนคร",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5077213,
+          13.7303066
+        ]
+      },
+      "properties": {
+        "osm_id": 5812248587,
+        "name": "คลองสาน",
+        "name_en": "Khlong San",
+        "name_th": "คลองสาน",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5920064,
+          13.6372768
+        ]
+      },
+      "properties": {
+        "osm_id": 6124793513,
+        "name": "ปู่เจ้า",
+        "name_en": "Pu Chao",
+        "name_th": "ปู่เจ้า",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5901599,
+          13.6215944
+        ]
+      },
+      "properties": {
+        "osm_id": 6124793514,
+        "name": "ช้างเอราวัณ",
+        "name_en": "Chang Erawan",
+        "name_th": "ช้างเอราวัณ",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5949273,
+          13.6084192
+        ]
+      },
+      "properties": {
+        "osm_id": 6124793515,
+        "name": "โรงเรียนนายเรือ",
+        "name_en": "Royal Thai Naval Academy",
+        "name_th": "โรงเรียนนายเรือ",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5970924,
+          13.6021243
+        ]
+      },
+      "properties": {
+        "osm_id": 6124793516,
+        "name": "ปากน้ำ",
+        "name_en": "Pak Nam",
+        "name_th": "ปากน้ำ",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6090352,
+          13.5919965
+        ]
+      },
+      "properties": {
+        "osm_id": 6124793517,
+        "name": "ศรีนครินทร์",
+        "name_en": "Srinagarindra",
+        "name_th": "ศรีนครินทร์",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.607905,
+          13.5841917
+        ]
+      },
+      "properties": {
+        "osm_id": 6124793521,
+        "name": "แพรกษา",
+        "name_en": "Phraek Sa",
+        "name_th": "แพรกษา",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6054607,
+          13.5777755
+        ]
+      },
+      "properties": {
+        "osm_id": 6124793522,
+        "name": "สายลวด",
+        "name_en": "Sai Luat",
+        "name_th": "สายลวด",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6076939,
+          13.5676866
+        ]
+      },
+      "properties": {
+        "osm_id": 6124793523,
+        "name": "เคหะฯ",
+        "name_en": "Kheha",
+        "name_th": "เคหะฯ",
+        "operator": null,
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.8630607,
+          13.7200739
+        ]
+      },
+      "properties": {
+        "osm_id": 6228668385,
+        "name": "คลองหลวงแพ่ง",
+        "name_en": "Khlong Luang Phaeng",
+        "name_th": "คลองหลวงแพ่ง",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.9249376,
+          13.7123679
+        ]
+      },
+      "properties": {
+        "osm_id": 6228668386,
+        "name": "เปรง",
+        "name_en": "Preng",
+        "name_th": "เปรง",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4933267,
+          13.7838726
+        ]
+      },
+      "properties": {
+        "osm_id": 6563228219,
+        "name": "สิรินธร",
+        "name_en": "Sirindhorn",
+        "name_th": "สิรินธร",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6258374,
+          13.9250126
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609012,
+        "name": "แยก คปอ.",
+        "name_en": "Yaek Kor Por Aor",
+        "name_th": "แยก คปอ.",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.621691,
+          13.9179713
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609016,
+        "name": "พิพิธภัณฑ์กองทัพอากาศ",
+        "name_en": "Royal Thai Air Force Museum",
+        "name_th": "พิพิธภัณฑ์กองทัพอากาศ",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6173961,
+          13.910714
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609017,
+        "name": "โรงพยาบาลภูมิพลอดุลยเดช",
+        "name_en": "Bhumibol Adulyadej Hospital",
+        "name_th": "โรงพยาบาลภูมิพลอดุลยเดช",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6090774,
+          13.8966129
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609018,
+        "name": "สะพานใหม่",
+        "name_en": "Saphan Mai",
+        "name_th": "สะพานใหม่",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6042685,
+          13.888451
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609019,
+        "name": "สายหยุด",
+        "name_en": "Sai Yud",
+        "name_th": "สายหยุด",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6007312,
+          13.8824483
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609020,
+        "name": "พหลโยธิน 59",
+        "name_en": "Phahonyothin 59",
+        "name_th": "พหลโยธิน 59",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5919727,
+          13.8675784
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609024,
+        "name": "กรมทหารราบที่ 11",
+        "name_en": "11th Infantry Regiment",
+        "name_th": "กรมทหารราบที่ 11",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5851786,
+          13.856049
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609025,
+        "name": "บางบัว",
+        "name_en": "Bang Bua",
+        "name_th": "บางบัว",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5818158,
+          13.850326
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609026,
+        "name": "กรมป่าไม้",
+        "name_en": "Royal Forest Department",
+        "name_th": "กรมป่าไม้",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.577105,
+          13.8423141
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609027,
+        "name": "มหาวิทยาลัยเกษตรศาสตร์",
+        "name_en": "Kasetsart University",
+        "name_th": null,
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5736286,
+          13.8364057
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609028,
+        "name": "เสนานิคม",
+        "name_en": "Sena Nikhom",
+        "name_th": "เสนานิคม",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5697222,
+          13.8297477
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609029,
+        "name": "รัชโยธิน",
+        "name_en": "Ratchayothin",
+        "name_th": "รัชโยธิน",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5664253,
+          13.8241206
+        ]
+      },
+      "properties": {
+        "osm_id": 6681609030,
+        "name": "พหลโยธิน 24",
+        "name_en": "Phahonyothin 24",
+        "name_th": "พหลโยธิน 24",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6914039,
+          13.786851
+        ]
+      },
+      "properties": {
+        "osm_id": 6703045990,
+        "name": "น้อมเกล้า",
+        "name_en": "Nom Klao",
+        "name_th": "น้อมเกล้า",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7111008,
+          13.7973754
+        ]
+      },
+      "properties": {
+        "osm_id": 6703045993,
+        "name": "มีนพัฒนา",
+        "name_en": "Min Phatthana",
+        "name_th": "มีนพัฒนา",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7512954,
+          13.6942952
+        ]
+      },
+      "properties": {
+        "osm_id": 6711003839,
+        "name": "สุวรรณภูมิ",
+        "name_en": "Suvarnabhumi",
+        "name_th": "สุวรรณภูมิ",
+        "operator": "เอเชียเอราวัน",
+        "network": "ARL",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6001541,
+          13.7429933
+        ]
+      },
+      "properties": {
+        "osm_id": 6711009224,
+        "name": "รามคำแหง",
+        "name_en": "Ramkhamhaeng",
+        "name_th": "รามคำแหง",
+        "operator": "เอเชียเอราวัน",
+        "network": "ARL",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6908166,
+          13.7328881
+        ]
+      },
+      "properties": {
+        "osm_id": 6711014684,
+        "name": "บ้านทับช้าง",
+        "name_en": "Ban Thap Chang",
+        "name_th": "บ้านทับช้าง",
+        "operator": "เอเชียเอราวัน",
+        "network": "ARL",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7485985,
+          13.7276817
+        ]
+      },
+      "properties": {
+        "osm_id": 6711016582,
+        "name": "ลาดกระบัง",
+        "name_en": "Lat Krabang",
+        "name_th": "ลาดกระบัง",
+        "operator": "เอเชียเอราวัน",
+        "network": "ARL",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5611427,
+          13.7509089
+        ]
+      },
+      "properties": {
+        "osm_id": 6711023184,
+        "name": "มักกะสัน",
+        "name_en": "Makkasan",
+        "name_th": "มักกะสัน",
+        "operator": "เอเชียเอราวัน",
+        "network": "ARL",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5421238,
+          13.7551065
+        ]
+      },
+      "properties": {
+        "osm_id": 6711026524,
+        "name": "ราชปรารภ",
+        "name_en": "Ratchaprarop",
+        "name_th": "ราชปรารภ",
+        "operator": "เอเชียเอราวัน",
+        "network": "ARL",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5349074,
+          13.75671
+        ]
+      },
+      "properties": {
+        "osm_id": 6711028526,
+        "name": "พญาไท",
+        "name_en": "Phaya Thai",
+        "name_th": "พญาไท",
+        "operator": "เอเชียเอราวัน",
+        "network": "ARL",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5620359,
+          13.8166807
+        ]
+      },
+      "properties": {
+        "osm_id": 6966466946,
+        "name": "ห้าแยกลาดพร้าว",
+        "name_en": "Ha Yaek Lat Phrao",
+        "name_th": "ห้าแยกลาดพร้าว",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4693198,
+          13.7558013
+        ]
+      },
+      "properties": {
+        "osm_id": 7096345624,
+        "name": "ไฟฉาย",
+        "name_en": "Fai Chai",
+        "name_th": "ไฟฉาย",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5166499,
+          13.7393113
+        ]
+      },
+      "properties": {
+        "osm_id": 7769630266,
+        "name": "กรุงเทพ",
+        "name_en": "Bangkok",
+        "name_th": "กรุงเทพ",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4787743,
+          13.7606966
+        ]
+      },
+      "properties": {
+        "osm_id": 7769630267,
+        "name": "ธนบุรี",
+        "name_en": "Thonburi",
+        "name_th": "ธนบุรี",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4577913,
+          13.72079
+        ]
+      },
+      "properties": {
+        "osm_id": 7769639096,
+        "name": "บางหว้า",
+        "name_en": "Bang Wa",
+        "name_th": "บางหว้า",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4570233,
+          13.7202698
+        ]
+      },
+      "properties": {
+        "osm_id": 7769639097,
+        "name": "บางหว้า",
+        "name_en": "Bang Wa",
+        "name_th": "บางหว้า",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5307752,
+          13.8061627
+        ]
+      },
+      "properties": {
+        "osm_id": 7769639098,
+        "name": "เตาปูน",
+        "name_en": "Tao Poon",
+        "name_th": "เตาปูน",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "MRT",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5037139,
+          13.7211681
+        ]
+      },
+      "properties": {
+        "osm_id": 7781133227,
+        "name": "กรุงธนบุรี",
+        "name_en": "Krung Thon Buri",
+        "name_th": "กรุงธนบุรี",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "monorail",
+        "railway": "stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5266863,
+          13.720816
+        ]
+      },
+      "properties": {
+        "osm_id": 7781158247,
+        "name": null,
+        "name_en": "Saint Louis",
+        "name_th": "เซนต์หลุยส์",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": "BTS",
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5966038,
+          13.6450158
+        ]
+      },
+      "properties": {
+        "osm_id": 7781303392,
+        "name": "สำโรง",
+        "name_en": "Samrong",
+        "name_th": "สำโรง",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5494741,
+          13.8266181
+        ]
+      },
+      "properties": {
+        "osm_id": 7787093471,
+        "name": "จตุจักร",
+        "name_en": "Chatuchak",
+        "name_th": "จตุจักร",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "รถไฟฟ้าชานเมือง สายสีแดง",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5574987,
+          13.8415934
+        ]
+      },
+      "properties": {
+        "osm_id": 7787093472,
+        "name": "วัดเสมียนนารี",
+        "name_en": "Wat Samian Nari",
+        "name_th": "วัดเสมียนนารี",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "รถไฟฟ้าชานเมือง สายสีแดง",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5616724,
+          13.8493659
+        ]
+      },
+      "properties": {
+        "osm_id": 7787093474,
+        "name": "บางเขน",
+        "name_en": "Bang Khen",
+        "name_th": "บางเขน",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "รถไฟฟ้าชานเมือง สายสีแดง",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5675309,
+          13.8602057
+        ]
+      },
+      "properties": {
+        "osm_id": 7787093475,
+        "name": "ทุ่งสองห้อง",
+        "name_en": "Thung Song Hong",
+        "name_th": "ทุ่งสองห้อง",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "รถไฟฟ้าชานเมือง สายสีแดง",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.581936,
+          13.8863144
+        ]
+      },
+      "properties": {
+        "osm_id": 7787093476,
+        "name": "หลักสี่",
+        "name_en": "Lak Si",
+        "name_th": "หลักสี่",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "รถไฟฟ้าชานเมือง สายสีแดง",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5888732,
+          13.898657
+        ]
+      },
+      "properties": {
+        "osm_id": 7787093477,
+        "name": "การเคหะ",
+        "name_en": "Kan Kheha",
+        "name_th": "การเคหะ",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "รถไฟฟ้าชานเมือง สายสีแดง",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5978685,
+          13.914688
+        ]
+      },
+      "properties": {
+        "osm_id": 7787093478,
+        "name": "ดอนเมือง",
+        "name_en": "Don Muang",
+        "name_th": "ดอนเมือง",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "รถไฟฟ้าชานเมือง สายสีแดง;การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6053753,
+          13.9657233
+        ]
+      },
+      "properties": {
+        "osm_id": 7787093479,
+        "name": "หลักหก (ม.รังสิต)",
+        "name_en": "Lak Hok (Rangsit U.)",
+        "name_th": null,
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "รถไฟฟ้าชานเมือง สายสีแดง",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7234827,
+          13.8035436
+        ]
+      },
+      "properties": {
+        "osm_id": 7947495107,
+        "name": "เคหะรามคำแหง",
+        "name_en": "Keha Ramkhamhaeng",
+        "name_th": "เคหะรามคำแหง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5037162,
+          13.7210551
+        ]
+      },
+      "properties": {
+        "osm_id": 7947551368,
+        "name": "กรุงธนบุรี",
+        "name_en": "Krung Thon Buri",
+        "name_th": "กรุงธนบุรี",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": "monorail",
+        "railway": "stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5037147,
+          13.7211055
+        ]
+      },
+      "properties": {
+        "osm_id": 7947551369,
+        "name": "กรุงธนบุรี",
+        "name_en": "Krung Thon Buri",
+        "name_th": "กรุงธนบุรี",
+        "operator": "กรุงเทพธนาคม",
+        "network": "BTS",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6465227,
+          13.9323658
+        ]
+      },
+      "properties": {
+        "osm_id": 8214007176,
+        "name": "คูคต",
+        "name_en": "Khu Khot",
+        "name_th": "คูคต",
+        "operator": "กรุงเทพธนาคม",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5747847,
+          13.8069826
+        ]
+      },
+      "properties": {
+        "osm_id": 8717933838,
+        "name": "ลาดพร้าว",
+        "name_en": "Lat Phrao",
+        "name_th": "ลาดพร้าว",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7390249,
+          13.8132889
+        ]
+      },
+      "properties": {
+        "osm_id": 8730762307,
+        "name": "แยกร่มเกล้า",
+        "name_en": "Yaek Rom Klao",
+        "name_th": "แยกร่มเกล้า",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7330443,
+          13.8100296
+        ]
+      },
+      "properties": {
+        "osm_id": 8730762313,
+        "name": "มีนบุรี",
+        "name_en": "Min Buri",
+        "name_th": "มีนบุรี",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5417111,
+          13.8040313
+        ]
+      },
+      "properties": {
+        "osm_id": 8986366369,
+        "name": "กรุงเทพอภิวัฒน์",
+        "name_en": "Krung Thep Aphiwat",
+        "name_th": "กรุงเทพอภิวัฒน์",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.534213,
+          13.8221332
+        ]
+      },
+      "properties": {
+        "osm_id": 8990382534,
+        "name": "บางซ่อน",
+        "name_en": "Bang Son",
+        "name_th": "บางซ่อน",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "รถไฟฟ้าชานเมือง สายสีแดง",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6758788,
+          13.7782911
+        ]
+      },
+      "properties": {
+        "osm_id": 9697484713,
+        "name": "สัมมากร",
+        "name_en": "Sammakorn",
+        "name_th": "สัมมากร",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6098956,
+          13.6367271
+        ]
+      },
+      "properties": {
+        "osm_id": 9734008618,
+        "name": "ทิพวัล",
+        "name_en": "Thipphawan",
+        "name_th": "ทิพวัล",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.622688,
+          13.6298427
+        ]
+      },
+      "properties": {
+        "osm_id": 9734008619,
+        "name": "ศรีเทพา",
+        "name_en": "Si Thepha",
+        "name_th": "ศรีเทพา",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6301104,
+          13.6331023
+        ]
+      },
+      "properties": {
+        "osm_id": 10830450760,
+        "name": "ศรีด่าน",
+        "name_en": "Si Dan",
+        "name_th": "ศรีด่าน",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6362735,
+          13.6434906
+        ]
+      },
+      "properties": {
+        "osm_id": 10830450761,
+        "name": "ศรีแบริ่ง",
+        "name_en": "Si Bearing",
+        "name_th": "ศรีแบริ่ง",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6421608,
+          13.6549747
+        ]
+      },
+      "properties": {
+        "osm_id": 10830450762,
+        "name": "ศรีลาซาล",
+        "name_en": "Si La Salle",
+        "name_th": "ศรีลาซาล",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6450683,
+          13.6676858
+        ]
+      },
+      "properties": {
+        "osm_id": 10830450763,
+        "name": "ศรีเอี่ยม",
+        "name_en": "Si Iam",
+        "name_th": "ศรีเอี่ยม",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6464727,
+          13.7011219
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419321,
+        "name": "ศรีนครินทร์ 38",
+        "name_en": "Srinagarindra 38",
+        "name_th": "ศรีนครินทร์ 38",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6441957,
+          13.7110971
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419322,
+        "name": "ศรีนุช",
+        "name_en": "Si Nut",
+        "name_th": "ศรีนุช",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6417798,
+          13.7252705
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419323,
+        "name": "กลันตัน",
+        "name_en": "Kalantan",
+        "name_th": "กลันตัน",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6447881,
+          13.7504111
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419325,
+        "name": "ศรีกรีฑา",
+        "name_en": "Si Kritha",
+        "name_th": "ศรีกรีฑา",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6455722,
+          13.7618191
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419326,
+        "name": "แยกลำสาลี",
+        "name_en": "Yaek Lam Sali",
+        "name_th": "แยกลำสาลี",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6397685,
+          13.7690755
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419327,
+        "name": "บางกะปิ",
+        "name_en": "Bang Kapi",
+        "name_th": "บางกะปิ",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6298421,
+          13.7746334
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419328,
+        "name": "ลาดพร้าว 101",
+        "name_en": "Lat Phrao 101",
+        "name_th": "ลาดพร้าว 101",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6231602,
+          13.7783677
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419329,
+        "name": "มหาดไทย",
+        "name_en": "Mahatthai",
+        "name_th": "มหาดไทย",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5841952,
+          13.8001638
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419330,
+        "name": "ภาวนา",
+        "name_en": "Phawana",
+        "name_th": "ภาวนา",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5944302,
+          13.7944253
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419331,
+        "name": "โชคชัย 4",
+        "name_en": "Chok Chai 4",
+        "name_th": "โชคชัย 4",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6075731,
+          13.7870921
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419332,
+        "name": "ลาดพร้าว 71",
+        "name_en": "Lat Phrao 71",
+        "name_th": "ลาดพร้าว 71",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6136576,
+          13.7837002
+        ]
+      },
+      "properties": {
+        "osm_id": 10867419333,
+        "name": "ลาดพร้าว 83",
+        "name_en": "Lat Phrao 83",
+        "name_th": "ลาดพร้าว 83",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6397451,
+          13.738394
+        ]
+      },
+      "properties": {
+        "osm_id": 11052599118,
+        "name": "หัวหมาก",
+        "name_en": "Hua Mak",
+        "name_th": "หัวหมาก",
+        "operator": "การรถไฟแห่งประเทศไทย",
+        "network": "การรถไฟแห่งประเทศไทย",
+        "station": null,
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5181159,
+          13.8597221
+        ]
+      },
+      "properties": {
+        "osm_id": 11364308559,
+        "name": "ศูนย์ราชการนนทบุรี",
+        "name_en": "Nonthaburi Civic Center",
+        "name_th": "ศูนย์ราชการนนทบุรี",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5206536,
+          13.8626592
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361871,
+        "name": "แคราย",
+        "name_en": "Khae Rai",
+        "name_th": "แคราย",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5163213,
+          13.8741356
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361876,
+        "name": "สนามบินน้ำ",
+        "name_en": "Sanambin Nam",
+        "name_th": "สนามบินน้ำ",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.505395,
+          13.906199
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361877,
+        "name": "แยกปากเกร็ด",
+        "name_en": "Yaek Pak Kret",
+        "name_th": "แยกปากเกร็ด",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5105744,
+          13.8892782
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361878,
+        "name": "สามัคคี",
+        "name_en": "Samakkhi",
+        "name_th": "สามัคคี",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5070888,
+          13.8985658
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361879,
+        "name": "กรมชลประทาน",
+        "name_en": "Royal Irrigation Department",
+        "name_th": "กรมชลประทาน",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.515577,
+          13.9064956
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361880,
+        "name": "เลี่ยงเมืองปากเกร็ด",
+        "name_en": "Pak Kret Bypass",
+        "name_th": "เลี่ยงเมืองปากเกร็ด",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5292604,
+          13.9041584
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361882,
+        "name": "แจ้งวัฒนะ-ปากเกร็ด 28",
+        "name_en": "Chaeng Watthana-Pak Kret 28",
+        "name_th": "แจ้งวัฒนะ-ปากเกร็ด 28",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5400085,
+          13.9005741
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361916,
+        "name": "ศรีรัช",
+        "name_en": "Si Rat",
+        "name_th": "ศรีรัช",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5484467,
+          13.8974279
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361947,
+        "name": "เมืองทองธานี",
+        "name_en": "Muang Thong Thani",
+        "name_th": "เมืองทองธานี",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5601498,
+          13.8933037
+        ]
+      },
+      "properties": {
+        "osm_id": 11364361977,
+        "name": "แจ้งวัฒนะ 14",
+        "name_en": "Chaeng Watthana 14",
+        "name_th": "แจ้งวัฒนะ 14",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7258382,
+          13.8125125
+        ]
+      },
+      "properties": {
+        "osm_id": 11364411040,
+        "name": "ตลาดมีนบุรี",
+        "name_en": "Min Buri Market",
+        "name_th": "ตลาดมีนบุรี",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5673522,
+          13.8907652
+        ]
+      },
+      "properties": {
+        "osm_id": 11364465363,
+        "name": "ศูนย์ราชการเฉลิมพระเกียรติ",
+        "name_en": "Government Complex",
+        "name_th": "ศูนย์ราชการเฉลิมพระเกียรติ",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5757143,
+          13.8875764
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501870,
+        "name": "โทรคมนาคมแห่งชาติ",
+        "name_en": "National Telecom",
+        "name_th": "โทรคมนาคมแห่งชาติ",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5826859,
+          13.8840791
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501879,
+        "name": "หลักสี่",
+        "name_en": "Lak Si",
+        "name_th": "หลักสี่",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5972049,
+          13.8743621
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501913,
+        "name": "วัดพระศรีมหาธาตุ",
+        "name_en": "Wat Phra Sri Mahathat",
+        "name_th": "วัดพระศรีมหาธาตุ",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5892957,
+          13.879939
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501914,
+        "name": "ราชภัฏพระนคร",
+        "name_en": "Rajabhat Phranakhon",
+        "name_th": "ราชภัฏพระนคร",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6026204,
+          13.8709544
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501917,
+        "name": "รามอินทรา 3",
+        "name_en": "Ram Inthra 3",
+        "name_th": "รามอินทรา 3",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.617815,
+          13.8627961
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501918,
+        "name": "ลาดปลาเค้า",
+        "name_en": "Lat Pla Khao",
+        "name_th": "ลาดปลาเค้า",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6261305,
+          13.8583122
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501919,
+        "name": "รามอินทรา กม.4",
+        "name_en": "Ram Inthra Kor Mor 4",
+        "name_th": "รามอินทรา กม.4",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6322263,
+          13.855015
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501920,
+        "name": "มัยลาภ",
+        "name_en": "Maiyalap",
+        "name_th": "มัยลาภ",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6428787,
+          13.8492636
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501922,
+        "name": "วัชรพล",
+        "name_en": "Vacharaphol",
+        "name_th": "วัชรพล",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6502444,
+          13.845267
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501923,
+        "name": "รามอินทรา กม.6",
+        "name_en": "Ram Inthra Kor Mor 6",
+        "name_th": "รามอินทรา กม.6",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6675745,
+          13.8337874
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501927,
+        "name": "รามอินทรา กม.9",
+        "name_en": "Ram Inthra Kor Mor 9",
+        "name_th": "รามอินทรา กม.9",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6587866,
+          13.8406246
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501928,
+        "name": "คู้บอน",
+        "name_en": "Khu Bon",
+        "name_th": "คู้บอน",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6772099,
+          13.8244533
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501929,
+        "name": "วงแหวนรามอินทรา",
+        "name_en": "Outer Ring Road-Ram Inthra",
+        "name_th": "วงแหวนรามอินทรา",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.702937,
+          13.8127236
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501940,
+        "name": "บางชัน",
+        "name_en": "Bang Chan",
+        "name_th": "บางชัน",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.685651,
+          13.8165312
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501941,
+        "name": "นพรัตน์",
+        "name_en": "Nopparat",
+        "name_th": "นพรัตน์",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7126294,
+          13.812694
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501942,
+        "name": "เศรษฐบุตรบำเพ็ญ",
+        "name_en": "Setthabutbamphen",
+        "name_th": "เศรษฐบุตรบำเพ็ญ",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7326906,
+          13.8084135
+        ]
+      },
+      "properties": {
+        "osm_id": 11364501951,
+        "name": "มีนบุรี",
+        "name_en": "Min Buri",
+        "name_th": "มีนบุรี",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5290855,
+          13.74651
+        ]
+      },
+      "properties": {
+        "osm_id": 11505460640,
+        "name": "สนามกีฬาแห่งชาติ",
+        "name_en": "National Stadium",
+        "name_th": "สนามกีฬาแห่งชาติ",
+        "operator": "ระบบขนส่งมวลชนกรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5195171,
+          13.7952591
+        ]
+      },
+      "properties": {
+        "osm_id": 12620662269,
+        "name": "รัฐสภา",
+        "name_en": "Parliament House",
+        "name_th": "รัฐสภา",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.512976,
+          13.7870134
+        ]
+      },
+      "properties": {
+        "osm_id": 12620662270,
+        "name": "ศรีย่าน",
+        "name_en": "Sri Yan",
+        "name_th": "ศรีย่าน",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5089937,
+          13.7796159
+        ]
+      },
+      "properties": {
+        "osm_id": 12620663626,
+        "name": "วชิรพยาบาล",
+        "name_en": "Vajira Hospital",
+        "name_th": "วชิรพยาบาล",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5055912,
+          13.7724242
+        ]
+      },
+      "properties": {
+        "osm_id": 12620679797,
+        "name": "หอสมุดแห่งชาติ",
+        "name_en": "National Library",
+        "name_th": "หอสมุดแห่งชาติ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5005931,
+          13.7660736
+        ]
+      },
+      "properties": {
+        "osm_id": 12620703194,
+        "name": "บางขุนพรหม",
+        "name_en": "Bang Khun Phrom",
+        "name_th": "บางขุนพรหม",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.495208,
+          13.7324871
+        ]
+      },
+      "properties": {
+        "osm_id": 12620703436,
+        "name": "สะพานพุทธฯ",
+        "name_en": "Memorial Bridge",
+        "name_th": "สะพานพุทธฯ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4923926,
+          13.7243208
+        ]
+      },
+      "properties": {
+        "osm_id": 12620703437,
+        "name": "วงเวียนใหญ่",
+        "name_en": "Wongwian Yai",
+        "name_th": "วงเวียนใหญ่",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4881199,
+          13.7118613
+        ]
+      },
+      "properties": {
+        "osm_id": 12620703438,
+        "name": "โรงพยาบาลสมเด็จพระปิ่นเกล้า",
+        "name_en": "Somdech Phra Pinklao Hospital",
+        "name_th": "โรงพยาบาลสมเด็จพระปิ่นเกล้า",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4824767,
+          13.6954627
+        ]
+      },
+      "properties": {
+        "osm_id": 12620703439,
+        "name": "ดาวคะนอง",
+        "name_en": "Dao Khanong",
+        "name_th": "ดาวคะนอง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5370702,
+          13.7291982
+        ]
+      },
+      "properties": {
+        "osm_id": 12803589960,
+        "name": "สีลม",
+        "name_en": "Si Lom",
+        "name_th": "สีลม",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5099097,
+          13.7422095
+        ]
+      },
+      "properties": {
+        "osm_id": 12803915074,
+        "name": "วัดมังกร",
+        "name_en": "Wat Mangkon",
+        "name_th": "วัดมังกร",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5023022,
+          13.7470004
+        ]
+      },
+      "properties": {
+        "osm_id": 12803915076,
+        "name": "สามยอด",
+        "name_en": "Sam Yot",
+        "name_th": "สามยอด",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4946239,
+          13.7443259
+        ]
+      },
+      "properties": {
+        "osm_id": 12803915077,
+        "name": "สนามไชย",
+        "name_en": "Sanam Chai",
+        "name_th": "สนามไชย",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5301206,
+          13.7320608
+        ]
+      },
+      "properties": {
+        "osm_id": 12803915078,
+        "name": "สามย่าน",
+        "name_en": "Sam Yan",
+        "name_th": "สามย่าน",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4857002,
+          13.7383645
+        ]
+      },
+      "properties": {
+        "osm_id": 12803915080,
+        "name": "อิสรภาพ",
+        "name_en": "Itsaraphap",
+        "name_th": "อิสรภาพ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5410464,
+          13.8023925
+        ]
+      },
+      "properties": {
+        "osm_id": 12803915082,
+        "name": "บางซื่อ",
+        "name_en": "Bang Sue",
+        "name_th": "บางซื่อ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5634165,
+          13.7491853
+        ]
+      },
+      "properties": {
+        "osm_id": 12805950167,
+        "name": "เพชรบุรี",
+        "name_en": "Phetchaburi",
+        "name_th": "เพชรบุรี",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": null,
+        "station": "subway",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5442604,
+          13.9104409
+        ]
+      },
+      "properties": {
+        "osm_id": 12849038005,
+        "name": "อิมแพ็ค เมืองทองธานี",
+        "name_en": "Impact Muang Thong Thani",
+        "name_th": "อิมแพ็ค เมืองทองธานี",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5456387,
+          13.9183795
+        ]
+      },
+      "properties": {
+        "osm_id": 12849038006,
+        "name": "ทะเลสาบเมืองทองธานี",
+        "name_en": "Lake Muang Thong Thani",
+        "name_th": "ทะเลสาบเมืองทองธานี",
+        "operator": "นอร์ทเทิร์นบางกอกโมโนเรล",
+        "network": "MRT",
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7504793,
+          13.6914254
+        ]
+      },
+      "properties": {
+        "osm_id": 13373875189,
+        "name": "อาคารผู้โดยสารหลัก",
+        "name_en": null,
+        "name_th": "อาคารผู้โดยสารหลัก",
+        "operator": "บริษัท ท่าอากาศยานไทย จำกัด (มหาชน)",
+        "network": null,
+        "station": "light_rail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7482188,
+          13.6824933
+        ]
+      },
+      "properties": {
+        "osm_id": 13373875190,
+        "name": "อาคารเทียบเครื่องบินรองหลังที่ 1",
+        "name_en": "Midfield Satellite Concourse 1",
+        "name_th": "อาคารเทียบเครื่องบินรองหลังที่ 1",
+        "operator": "บริษัท ท่าอากาศยานไทย จำกัด (มหาชน)",
+        "network": null,
+        "station": "light_rail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.70018,
+          13.7916638
+        ]
+      },
+      "properties": {
+        "osm_id": 13410325190,
+        "name": "ราษฎร์พัฒนา",
+        "name_en": "Rat Phatthana",
+        "name_th": "ราษฎร์พัฒนา",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5042404,
+          13.7566773
+        ]
+      },
+      "properties": {
+        "osm_id": 13971907544,
+        "name": "อนุสาวรีย์ประชาธิปไตย",
+        "name_en": "Democracy Monument",
+        "name_th": "อนุสาวรีย์ประชาธิปไตย",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4838506,
+          13.6881174
+        ]
+      },
+      "properties": {
+        "osm_id": 13971907561,
+        "name": "บางปะแก้ว",
+        "name_en": "Bang Pakaeo",
+        "name_th": "บางปะแก้ว",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4972062,
+          13.6788409
+        ]
+      },
+      "properties": {
+        "osm_id": 13971907564,
+        "name": "บางปะกอก",
+        "name_en": "Bang Pakok",
+        "name_th": "บางปะกอก",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5044452,
+          13.6742741
+        ]
+      },
+      "properties": {
+        "osm_id": 13971907567,
+        "name": "แยกประชาอุทิศ",
+        "name_en": "Yaek Pracha Uthit",
+        "name_th": "แยกประชาอุทิศ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5115283,
+          13.669847
+        ]
+      },
+      "properties": {
+        "osm_id": 13971907570,
+        "name": "ราษฎร์บูรณะ",
+        "name_en": "Rat Burana",
+        "name_th": "ราษฎร์บูรณะ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5192637,
+          13.6579425
+        ]
+      },
+      "properties": {
+        "osm_id": 13971907573,
+        "name": "พระประแดง",
+        "name_en": "Phra Pradaeng",
+        "name_th": "พระประแดง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5257744,
+          13.6417015
+        ]
+      },
+      "properties": {
+        "osm_id": 13971907577,
+        "name": "ครุใน",
+        "name_en": "Khru Nai",
+        "name_th": "ครุใน",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6677515,
+          13.7737996
+        ]
+      },
+      "properties": {
+        "osm_id": 13980299805,
+        "name": "คลองบ้านม้า",
+        "name_en": "Khlong Ban Ma",
+        "name_th": "คลองบ้านม้า",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6585776,
+          13.7681518
+        ]
+      },
+      "properties": {
+        "osm_id": 13980300008,
+        "name": "ศรีบูรพา",
+        "name_en": "Si Burapha",
+        "name_th": "ศรีบูรพา",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6460934,
+          13.7627763
+        ]
+      },
+      "properties": {
+        "osm_id": 13980300011,
+        "name": "แยกลำสาลี",
+        "name_en": "Yaek Lam Sali",
+        "name_th": "แยกลำสาลี",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.638128,
+          13.7618549
+        ]
+      },
+      "properties": {
+        "osm_id": 13980320806,
+        "name": "รามคำแหง 40",
+        "name_en": "Ramkhamhaeng 40",
+        "name_th": "รามคำแหง 40",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6267029,
+          13.7605651
+        ]
+      },
+      "properties": {
+        "osm_id": 13980320809,
+        "name": "กกท.",
+        "name_en": "SAT",
+        "name_th": "กกท.",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6179734,
+          13.7590617
+        ]
+      },
+      "properties": {
+        "osm_id": 13980371085,
+        "name": "มหาวิทยาลัยรามคำแหง",
+        "name_en": "Ramkhamhaeng University",
+        "name_th": "มหาวิทยาลัยรามคำแหง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6098329,
+          13.7517193
+        ]
+      },
+      "properties": {
+        "osm_id": 13980371088,
+        "name": "รามคำแหง 12",
+        "name_en": "Ramkhamhaeng 12",
+        "name_th": "รามคำแหง 12",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5922548,
+          13.7522601
+        ]
+      },
+      "properties": {
+        "osm_id": 13980371091,
+        "name": "วัดพระราม 9",
+        "name_en": "Wat Phra Ram 9",
+        "name_th": "วัดพระราม 9",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5781074,
+          13.7553937
+        ]
+      },
+      "properties": {
+        "osm_id": 13980371094,
+        "name": "รฟม.",
+        "name_en": "MRTA",
+        "name_th": "รฟม.",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5622596,
+          13.7723859
+        ]
+      },
+      "properties": {
+        "osm_id": 13980403801,
+        "name": "ประชาสงเคราะห์",
+        "name_en": "Pracha Songkhro",
+        "name_th": "ประชาสงเคราะห์",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5521522,
+          13.7710641
+        ]
+      },
+      "properties": {
+        "osm_id": 13980403805,
+        "name": "ดินแดง",
+        "name_en": "Din Daeng",
+        "name_th": "ดินแดง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5424658,
+          13.7570617
+        ]
+      },
+      "properties": {
+        "osm_id": 13980403807,
+        "name": "ราชปรารภ",
+        "name_en": "Ratchaprarop",
+        "name_th": "ราชปรารภ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.536801,
+          13.751458
+        ]
+      },
+      "properties": {
+        "osm_id": 13980424259,
+        "name": "ประตูน้ำ",
+        "name_en": "Pratunam",
+        "name_th": "ประตูน้ำ",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.53036,
+          13.7537307
+        ]
+      },
+      "properties": {
+        "osm_id": 13980424262,
+        "name": "ราชเทวี",
+        "name_en": "Ratchathewi",
+        "name_th": "ราชเทวี",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5184065,
+          13.756864
+        ]
+      },
+      "properties": {
+        "osm_id": 13980424265,
+        "name": "ยมราช",
+        "name_en": "Yommarat",
+        "name_th": "ยมราช",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5107763,
+          13.7564664
+        ]
+      },
+      "properties": {
+        "osm_id": 13980424268,
+        "name": "หลานหลวง",
+        "name_en": "Lan Luang",
+        "name_th": "หลานหลวง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4927997,
+          13.759251
+        ]
+      },
+      "properties": {
+        "osm_id": 13980424271,
+        "name": "สนามหลวง",
+        "name_en": "Sanam Luang",
+        "name_th": "สนามหลวง",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4832828,
+          13.7608485
+        ]
+      },
+      "properties": {
+        "osm_id": 13980424274,
+        "name": "ศิริราช",
+        "name_en": "Siriraj",
+        "name_th": "ศิริราช",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4398761,
+          13.7889684
+        ]
+      },
+      "properties": {
+        "osm_id": 13980424277,
+        "name": "ตลิ่งชัน",
+        "name_en": "Taling Chan",
+        "name_th": "ตลิ่งชัน",
+        "operator": "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "network": "Metropolitan Rapid Transit",
+        "station": "subway",
+        "railway": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6411694,
+          13.7361269
+        ]
+      },
+      "properties": {
+        "osm_id": 14411846812,
+        "name": "หัวหมาก",
+        "name_en": "Hua Mak",
+        "name_th": "หัวหมาก",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.646216,
+          13.6765877
+        ]
+      },
+      "properties": {
+        "osm_id": 14411846813,
+        "name": "ศรีอุดม",
+        "name_en": "Si Udom",
+        "name_th": "ศรีอุดม",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.647083,
+          13.6908612
+        ]
+      },
+      "properties": {
+        "osm_id": 14411846814,
+        "name": "สวนหลวง ร.9",
+        "name_en": "Suan Luang Rama IX",
+        "name_th": "สวนหลวง ร.9",
+        "operator": "อีสเทิร์นบางกอกโมโนเรล",
+        "network": null,
+        "station": "monorail",
+        "railway": "station"
+      }
+    }
+  ]
+}

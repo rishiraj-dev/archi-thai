@@ -1,0 +1,9 @@
+{
+  "name": "bangkok-p3-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter @gmach/zoning-engine build && pnpm --filter web build",
+    "test": "pnpm --filter @gmach/zoning-engine test"
+  }
+}
