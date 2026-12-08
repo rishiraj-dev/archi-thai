@@ -1,6 +1,7 @@
 {
   "name": "bangkok-p3-monorepo",
   "private": true,
+  "packageManager": "pnpm@12.8.1",
   "scripts": {
     "dev": "pnpm --filter web dev",
     "build": "pnpm --filter @gmach/zoning-engine build && pnpm --filter web build",

@@ -16,28 +16,38 @@ Archi-Thai is a browser tool for real-estate developers and architects working i
 
 The rules come directly from the Bangkok Comprehensive Plan B.E. 2556 (Commercial Zone P.3 subzones `พ.3-1` to `พ.3-43`) and Thailand's Building Control Act B.E. 2522 (Ministerial Regulations No. 33 and No. 55), paired with official Bangkok Metropolitan Administration (BMA) GIS zoning polygons, BMA road right-of-way widths, BTS/MRT station coordinates, Overture 3D building footprints, OpenFreeMap streets, and Esri satellite imagery.
 
-## One-Line Docker Install and Run
+## Run with Docker
 
-If you have Docker installed, you can build and start the studio directly from GitHub in a single command (no local Node or pnpm setup needed):
-
-```bash
-docker build -t archi-thai https://github.com/rishiraj-dev/archi-thai.git && docker run --rm -p 3000:3000 archi-thai
-```
-
-Or if you already cloned the repository:
+From the repository checkout, build and start the studio:
 
 ```bash
-git clone git@github.com:rishiraj-dev/archi-thai.git && cd archi-thai && docker compose up --build
+docker compose up --build -d
 ```
 
-Then open `http://localhost:3000` in your browser.
+On Ubuntu, use `sudo docker compose up --build -d` if your account cannot access the Docker socket. If cloning requires GitHub authentication, authenticate when cloning and then build from that checkout. Docker does not need GitHub credentials for a local build.
+
+Open `http://localhost:3000` or use the server's hostname on port 3000. Check startup with `docker compose logs --tail 50 web`.
+
+If a build reports `EAI_AGAIN registry.npmjs.org`, check DNS first on the Ubuntu host and then inside a container:
+
+```bash
+getent ahosts registry.npmjs.org
+sudo docker run --rm node:22-alpine node -e 'require("node:dns").lookup("registry.npmjs.org", (error, address) => { if (error) throw error; console.log(address); })'
+```
+
+If the host resolves npm and the container reports a DNS error, check Docker's DNS settings. On Linux you can also retry the build using the host's network:
+
+```bash
+sudo docker build --network=host -t archi-thai .
+sudo docker run --rm -p 3000:3000 archi-thai
+```
 
 ## Local Development Setup (Node + pnpm)
 
 ### Prerequisites
 
-* Node.js 20 or newer (Node 22 recommended)
-* `pnpm` (v9 or newer; enable with `corepack enable` if not installed)
+* Node.js 22.13 or newer
+* The pnpm version pinned in `package.json`
 
 ### Install and Start
 
@@ -48,7 +58,8 @@ Then open `http://localhost:3000` in your browser.
    ```
 2. Install dependencies:
    ```bash
-   pnpm install
+   npm install --global "$(node -p 'require("./package.json").packageManager')"
+   pnpm install --frozen-lockfile
    ```
 3. Start the development server:
    ```bash
